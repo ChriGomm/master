@@ -24,11 +24,11 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="false"
-     inkscape:zoom="1.4142136"
-     inkscape:cx="275.77164"
-     inkscape:cy="165.10943"
+     inkscape:zoom="1.28"
+     inkscape:cx="-60.9375"
+     inkscape:cy="128.90625"
      inkscape:window-width="1920"
-     inkscape:window-height="1011"
+     inkscape:window-height="1056"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -38,11 +38,6 @@
        position="23.087017,229.40575"
        orientation="0,-1"
        id="guide1021"
-       inkscape:locked="false" />
-    <sodipodi:guide
-       position="45.703875,242.38047"
-       orientation="1,0"
-       id="guide1025"
        inkscape:locked="false" />
   </sodipodi:namedview>
   <defs
@@ -281,6 +276,11 @@
        style="fill:none;stroke:#000000;stroke-width:0.167699;stroke-linejoin:bevel;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#Arrow3)"
        d="m 52.661931,45.285014 c 0.858316,1.575915 1.196169,7.15818 0.513096,8.875971"
        id="path2484"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.345;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0.69, 1.38;stroke-dashoffset:0;stroke-opacity:1"
+       d="M 44.296247,27.526239 C 47.029668,46.794557 47.125089,59.24671 73.35486,64.581892"
+       id="path10085"
        sodipodi:nodetypes="cc" />
   </g>
 </svg>
