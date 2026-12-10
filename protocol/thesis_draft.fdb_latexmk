@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber thesis_draft"] 1795596717.26217 "thesis_draft.bcf" "thesis_draft.bbl" "thesis_draft" 1796207027.54638 0
+["biber thesis_draft"] 0 "thesis_draft.bcf" "thesis_draft.bbl" "thesis_draft" 1796654839.88541 -1
   "sources4.bib" 1795596717.07288 61585 cb249985c7aa104ea63432ab785ae579 ""
-  "thesis_draft.bcf" 1796207027.37778 110310 bc7e06dab48681babbfe7473bfa13506 "pdflatex"
+  "thesis_draft.bcf" 1796654839.71735 110310 bc7e06dab48681babbfe7473bfa13506 "pdflatex"
   (generated)
   "thesis_draft.bbl"
   "thesis_draft.blg"
   (rewritten before read)
-["pdflatex"] 1796207025.47909 "/home/christian/Documents/master/protocol/thesis_draft.tex" "thesis_draft.pdf" "thesis_draft" 1796207027.54656 0
+["pdflatex"] 1796654837.71161 "/home/christian/Documents/master/protocol/thesis_draft.tex" "thesis_draft.pdf" "thesis_draft" 1796654839.88559 0
   "/etc/texmf/web2c/texmf.cnf" 1758895203.64774 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/christian/Documents/master/protocol/thesis_draft.tex" 1788436085.2235 13402 09c852172e2cc036a37b7a3958b510d2 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/mnsymbol/MnSymbolA.enc" 1177804218 3341 78e600b269762aa2a25a5293cc4535c0 ""
@@ -366,22 +366,24 @@
   "StandardPages.sty" 1759150099.35658 3802 cf878797be82f080136d69564456bed0 ""
   "pictures/Deltas4.pdf" 1785858926.73742 171388 013694504934a3046d5091ca7b693204 ""
   "pictures/chain_with_interaction_arrows_wo_dipole.pdf" 1789748320.29083 5753 64050cdf35f688c15ec2e9fc6224bdcc ""
-  "pictures/edge_and_gap_xy_model2.pdf" 1793970756.61448 275980 871c1b9b315d8a528d96e95b356d8f63 ""
-  "pictures/edge_gap_stability_trapnoise_x.pdf" 1793379235.99565 377584 06656ded6f03f6e0a9c25647352d7104 ""
+  "pictures/edge_gap_stability_trapnoise_x_version3.pdf" 1796494561.1413 343170 f8c7729a0a629f5edfefb68b892710b3 ""
   "pictures/edge_occupation_alpha2.pdf" 1789999516.67993 346506 9ad475bda9dd0466f422f7ad674eb403 ""
-  "pictures/edge_stability_trapnoise_x_version2.pdf" 1793368424.29338 313491 e9c48872ba104c77146fce5bc19d05b1 ""
+  "pictures/edge_stability_trapnoise_x_version3.pdf" 1796494869.00199 228499 ff3679a11e7b768c7e172e174f29b815 ""
   "pictures/necessary_trap_displacement_for_excitation.pdf" 1795456866.68894 14650 6fb27b739dd04545bc4344e67c4557c0 ""
   "pictures/quadratic_completion2.pdf" 1796204300.54897 5154 13589d7acdd2c5c2e8633a538981e983 ""
   "pictures/spectrum_abs_of_tuned_BdG_various_chainlengths_for_gap_10V.pdf" 1787160891.29682 214924 ed6dd8dbc9dbfe002d47044bac442ac2 ""
   "pictures/spectrum_abs_of_tuned_BdG_various_shift_opt.pdf" 1785851082.59829 326975 71c518aed17a20bbb93fc0a6679c5923 ""
   "pictures/tuning_first_order_to_zero4.pdf" 1787226470.9866 439941 396fd01ba7dd3cf636eae2637e4c2520 ""
+  "pictures/tuning_first_order_to_zero_well.pdf" 1796480072.63667 247502 f8426074240ff47c235d0b313a4f10d1 ""
+  "pictures/tuning_first_order_to_zero_xy.pdf" 1796654654.40867 247173 2c4c25fedd65017eac290b3ca3f42866 ""
+  "pictures/xy_displacement_backup.png" 1796652653.80406 234039 6b5c8cd930f33603d92136f6d96ad41a ""
   "thesis/Appendix_derivation_Hamiltonian.tex" 1788363907.48251 15865 b05e7e19dbe3b17cf4bfc2eff6489329 ""
-  "thesis/motional_topology.tex" 1796207025.29965 51342 4b17b72f98767a96b1c6156862a01131 ""
+  "thesis/motional_topology.tex" 1796654837.53435 55059 2d4a07fcd54fc53cc660c0b9a103e37c ""
   "thesis/theory.tex" 1792422462.19874 51531 4398390fd7e45b072c45202a59b63eca ""
-  "thesis_draft.aux" 1796207027.37178 31744 c590ffab783ef485a418f8cb3b1f0152 "pdflatex"
-  "thesis_draft.bbl" 1795596717.80157 77590 83281e60fbab348071f3e077fc04177f "biber thesis_draft"
-  "thesis_draft.out" 1796207026.71664 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "thesis_draft.run.xml" 1796207027.37898 2484 5f8edbd782c692ffa530ad7323efe339 "pdflatex"
+  "thesis_draft.aux" 1796654839.71237 33493 4b31b67da6ff5ad8b1cf8d30a9336168 "pdflatex"
+  "thesis_draft.bbl" 1796650219.92083 77590 83281e60fbab348071f3e077fc04177f "biber thesis_draft"
+  "thesis_draft.out" 1796654838.84913 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "thesis_draft.run.xml" 1796654839.71844 2484 5f8edbd782c692ffa530ad7323efe339 "pdflatex"
   "thesis_draft.tex" 1788436085.2235 13402 09c852172e2cc036a37b7a3958b510d2 ""
   (generated)
   "thesis_draft.aux"

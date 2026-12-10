@@ -1,0 +1,594 @@
+\chapter{Theoretical Background}
+\section{Rydberg atoms}
+\subsection{Characterization}
+\subsection{Interactions between Rydberg atoms}
+\subsubsection{Van der Waals}
+\subsubsection{Dipole-Dipole}
+\subsection{Dipole traps}\label{sec:dipole traps}
+A widely used technique to trap neutral atoms are optical tweezer/ dipole traps. In the simplest classical model, an external electric field $\mathbf{E}$ induces a dipole moment $\mathbf{p}$ in the atom, with which it interacts. The potential describing this interaction is just
+\begin{align*}
+    V &= -\half\,\braket{\mathbf{p}\mathbf{E}}\\
+    &=-\alpha\, I
+\end{align*}
+with a constant $\alpha$ and the intensity of the electric field $I$. In the case of a induced dipole moment $\mathbf{d}$ between two levels the potential in the rotating wave approximation takes the form
+\begin{align*}
+    V &= \frac{\mathbf{d}^2}{2\epsilon_0\hbar c}\,\frac{I}{\Delta}
+\end{align*}
+With the detuning $\Delta=\omega_E-\omega_0$ between the frequency of the laser $\omega_E$ and the transition frequency$\omega_0$ between the two levels. The potential is attractive for red detuning $\Delta<0$ and repulsive for blue detuning $\Delta>0$.
+For a elliptically shaped laser beam \cite{oechsnerAnamorphicShapingLaser2019} the intensity profile is \cite{grimmOpticalDipoleTraps1999}
+\begin{align*}
+    I(x,y,z)&= P(z)\,\exp\left(-\frac{x^2}{\sigma_x^2(z)}-\frac{y^2}{\sigma_y^2(z)}\right)
+\end{align*}
+Assuming the atom is constraint within a small distance from a minimum or maximum of this potential, one can expand the intensity to second order and reach an effective harmonic trap potential 
+\begin{align*}
+    V&= \half\,m\,\left(\omega_xx^2+\omega_y y^2+ \omega_zz^2\right)
+\end{align*}
+Consider the example of a circular gaussian beam with intensity profile
+\begin{align*}
+    I(r,z)&=\frac{wP}{\pi w^2(z)}\,\exp\left(-2\,\frac{r^2}{w^2(z)}\right)
+\end{align*}
+where radial beam modulation is $w(z)=w_0\,\sqrt{1+(z/z_R)^2}$. The constant $w_0$ is called the beam waist and describes the waist of the gaussian at $z=0$. The trap depth $\tilde{V}=V(\mathbf{r}=0)$ is the value of the potential at its maximum. Expanding the potential to second order one reaches at the harmonic potential
+\begin{align*}
+    V &= \half\,m\,\left(\omega_r^2\,r^2+\omega_z^2\,z^2\right)\\
+    \text{with}\quad \omega_r&=\left( \frac{4\tilde{V}}{m\,w_0^2} \right)^{1/2}\\
+    \omega_z&=\left( \frac{2\tilde{V}}{m\,z_R^2} \right)^{1/2}
+\end{align*}
+This allows one to compute the relative error in trap frequency from known beam waist error and trap depth uncertainty using the gaussian error propagation formula.
+\begin{align*}
+    \frac{\delta\omega_r}{\omega_r}&=\left( \frac14\,\left(\frac{\delta\tilde{V}}{\tilde{V}}\right)^2+\left(\frac{\delta w_0}{w_0}\right)^2 \right)^{1/2}
+\end{align*}
+\subsubsection{Trapping of Rydberg atoms}
+Atoms in Rydberg state can also be trapped in an optical tweezer. This can be achieved using two different approaches. Since the highest transition frequencies of neighboring Rydberg states are in the regime up to around $\sim\,$THz, the trapping laser would have to have a wavelength of $>300\,\mu$m, Which would prevent trapping of atoms in distances of a few $\mu$m, as is common for usual Rydberg experiments. A trapping laser with a typical wavelength of $1\,\mu$m creates a ponderomotive potential for the Rydberg electron, which attracts the electron to intensity minima. Thus the atom can be trapped by a hollow, so called, bottle beam, Where a intensity minimum is engineered in the center of the laser beam. Using this technique, trap frequencies from $\omega/(2\pi)=1-23\,$kHz have been achieved \cite{cortinasLaserTrappingCircular2020,mehaignerieInteractingCircularRydberg2025,ArrayIndividualCircular}.
+% , which could maybe be increased to $\sim100\,$kHz \cite{}. The paper of Ravon at al. does not mention the necessary parameters to compute this. It is given a trap depth of $70\,\mu$K, but no waist of the trapping beam is given. The paper arranges atoms in a distance of $15\,\mu$m. Thus assuming this distance is bigger than the waist of the bottle beam, one can estimate trap frequency as $\sim10\,$kHz, going to $\sim100\,$kHz for a waist of $1.5\,\mu$m. 
+
+The second option is to use alkaline earth atoms, which have a second valence electron. Therefore they retain the necessary polarizability to be trapped in a red-detuned highly focused laser beam. In this way trapping frequencies for atoms in low angular momentum Rydberg states of $\sim40\,$kHz have been achieved \cite{wilsonTrappingAlkalineEarth2022}. For circular Rydberg states, trap frequencies of $\approx20\,$kHz have been reported \cite{holzlLongLivedCircularRydberg2024}, but I expect that trap frequencies of $\sim100\,$kHz are possible as is usual for ground state trapping \cite{nogretteSingleAtomTrappingHolographic2014}.\\\\
+Different optical instruments are used to generate the array of gaussian trapping beams. The most used devices are digital mirror devices (DMD), acousto-optical deflectors (AOD) and spatial light modulators (SLM). A DMD is an array of digitally addressable micro-mirrors with two binary configurations per mirror, which  produces an amplitude mask for the laser beam. 
+
+The AOD consists of a transparent material, in which acousto-mechanical waves are generated using radio-frequency driven piezo-elements. The hence formed density grid generates a diffraction pattern in the transmitted laser beam. The device is constructed in a way that only one diffractive order is present, which constitutes the tightly focused tweezer beam of a trap. It is possible to feed multiple different laser tones into the device, which each create there own optical trap \cite{masterThesisAOD}. 
+
+The SLM is based on a mirror coated with a birefringent liquid crystal, which is divided in individually addressable cells/pixels. By controlling the voltage that is applied to each pixel the refractive index of the liquid crystal coat is adapted, creating the possibility of imprinting the phase pattern of choice on the reflected laser beam. A downstream aspheric lense transfers this phase pattern into an amplitude pattern in its focal plane, creating the corresponding tweezer array \cite{nogretteSingleAtomTrappingHolographic2014a}.\\\\
+Optical imperfections in the setup of the tweezer trap generating system lead to inhomogeneous traps that have to be corrected using different methods. Usually the tweezers are homogenized by measuring the intensities of the trapping beams and adapting light-modulating device correspondingly \cite{nogretteSingleAtomTrappingHolographic2014a}. In a second step measurements of the trapped atoms are used to infer non-uniform tweezer properties. A trap induces a light shift in the atomic levels that depends on its depth. The exploitation of this information was used to generate a homogeneity of trap depths in the form of a standard deviation of $~2\,\%$ \cite{endresAtombyatomAssemblyDefectfree2016,tamuraHighlyUniformHolographic2016}. In another approach information available from an applied sisyphus-cooling protocol was exploited to reach standard deviations of $~0.3\,\%$ \cite{taoUniversalGlobalGates2026}. Recently an array architecture, where each atom is trapped by a a laser beam provided by an individual optical fiber, which promises very high site-specific control over the trapping parameters \cite{liFiberArrayArchitecture2025}.
+
+
+
+
+
+\section{Symmetry protected topological phases}
+
+\subsection{Fock space operators}
+\subsubsection{Fock space}
+This chapter will start with first recapitalizing the second quantization from a mathematical point of view. Beginning with a Hilbert space $\mathfrak{h}$ for a single particle, this shall be embedded into the large Fock space. The first step is to consider the $M$-particle space $\otimes_{i=1}^M\mathfrak{h}$. For fermions or bosons the space has to be anti-symmetrized or symmetrized respectively. This is accomplished by the action of the (anti-)symmetrizing operator.
+\begin{align*}
+    P_\pm^M&=\frac{1}{M!}\,\sum_{\sigma\in S_M}(\pm1)^{\text{sgn}(\sigma)}\sigma 
+\end{align*}
+$S_M$ is the set of all permutations of the M-particle indices.
+The Fock space is then the direct sum over the (anti-)symmetrized spaces over all particle numbers
+\begin{align*}
+    \mathfrak{F}=\bigoplus_{M=0}^\infty P^M_\pm\left(\otimes_{i=1}^M\mathfrak{h}\right)=: \bigoplus_{M=0}^\infty\mathfrak{f}_M
+\end{align*}
+A single particle operator $A_s:\mathfrak{h}\to\mathfrak{h}$ can then be embedded into the Fock space by lifting it into the $M$-particle spaces via
+\begin{align*}
+    A^{(M)}=\sum_{i=1}^M\bigotimes_{j=1}^M\left( \delta_{i\neq j}\,\mathbb{1} + \delta_{i=j}\,A_s \right)
+\end{align*}
+The operator on the Fock space $A$ then corresponds to the sum over all lifted operators
+\begin{align*}
+    A&= \bigoplus_{M=0}^\infty A^{(M)}
+\end{align*}
+As can already be seen from this expression operators, defined like this, conserve the particle number, as they are block diagonal with respect to the constant particle number blocks. In order to introduce operators which can mix particle numbers one has to already start with operators on the multi-particle space $$B_{K,L}:\otimes_{i=1}^K\mathfrak{h} \to \otimes_{i=1}^L\mathfrak{h},$$ 
+whereas the operator $B_{K,L}$ has to conserve the symmetry of states.
+One then can lifts this operator into higher particle space as an operator $B^{(M)}:\mathfrak{f}_M\to\mathfrak{f}_{M+\Delta}$, where ($\Delta=L-K$), by considering all $M!\,(M+\Delta)!/(K!\,L!)$ possible connections, between the spaces. The full operator is then the sum
+\begin{align*}
+    B&= \bigoplus_{M=\text{max}(K,K-\Delta)}^\infty B^{(M)}
+\end{align*}
+\subsubsection{Second quantization}\label{sec:second_quantization}
+
+For an orthonormal subset $(\alpha_1,\dots,\alpha_N)\subseteq B$ of a basis of the one-particle space $\mathfrak{h}$ with prevalence-vector $(n_1,\dots,n_N)$, $\sum_{i=1}^N n_i=M$, one can construct a family $\Phi=(\phi_1,\dots,\phi_M)$ of $M$ states by stacking the states together according to their prevalence. From this family an (anti-)symmetric state $\ket{\phi}$ can be created via
+\begin{align}\label{eq:fock_state}
+    \ket{\Phi}&= \frac{\sqrt{M!}}{\sqrt{n_1!\cdots n_N!}}\,P_\pm^M\left( \Phi\right)\notag\\
+    &=\frac{1}{\sqrt{M!\,n_1!\cdots n_N!}}\,\sum_{\sigma\in S_M} \phi_{\sigma(1)}\otimes\cdots\otimes\phi_{\sigma(M)}\\
+    &=:\ket{n_1\phi_1,\dots,n_N\phi_N}\notag
+\end{align}
+One can then introduce creation and annihilation operators for a one-particle state $\psi\in B$ acting on any $M$-particle state by defining
+\begin{align*}
+    a^\dagger(\psi)\,\ket{\Phi}&=\sqrt{M+1}\, \frac{\sqrt{M!}}{\sqrt{n_1!\cdots n_N!}}\,P_\pm^{M+1}\left(\psi\otimes \phi_1 \otimes \cdots\otimes\phi_M \right)\\
+    &=\sqrt{n_\psi+1}\,\ket{n_1\phi_1,\dots,(n_\psi+1)\psi,\dots,n_N\phi_N}\\
+    a(\psi)\,\ket{\Phi}&= \sqrt{M}\,\braket{\psi|\Phi}_\text{partial}=\sqrt{M}\,\frac{\sqrt{M!}}{\sqrt{n_1!\cdots n_N!}}\,n_\psi\,\frac{(M-1)!}{M!}\,P_\pm^{M-1}\left(\phi_1 \otimes \cdots\otimes\phi_{M-1} \right)\\
+    &=\frac{\sqrt{(M-1)!}}{\sqrt{n_1!\cdots (n_\psi-1)!\cdots n_N!}}\,\sqrt{n_\psi}\,P_\pm^{M-1}\left(\phi_1 \otimes \cdots\otimes\phi_{M-1} \right)\\
+    &=\sqrt{n_\psi}\,\ket{n_1\phi_1,\dots,(n_\psi-1)\psi,\dots,n_N\phi_N}
+\end{align*}
+where for a vector $\ket{\alpha}=\alpha_1\otimes\cdots\otimes\alpha_M$ the above scalar product is defined as 
+\begin{align*}\braket{\psi|\alpha}_\text{partial}=\braket{\psi|\alpha_1}\,\alpha_2\otimes\cdots\otimes\alpha_M.
+\end{align*}
+The operation $(M+1)!\,P_\pm^{M+1}\left(\psi\otimes \phi_1 \otimes \cdots\otimes\phi_M \right)$ is equivalent to inserting the vector $\psi$ at every position of every tensor product, which is involved in building the state $\ket{\phi}$. 
+In the next step I want to present, how one can represent the multi-particle operators in terms of creation and annihilation operators. Therefore one resorts to the basis of the one-particle space $\mathfrak{h}$ and define $a_i:=a(\phi_i)$. Let us consider a generic operator $A_s=\ket{\phi_\alpha}\bra{\phi_\beta}$ written in bra-ket notation in the single-body space. The lifted operator $A^{(M)}$ on  in the $M$-particle space takes the form
+\begin{align*}
+    A^{(M)}&=\sum_{i=1}^M \mathbb{1}\otimes\cdots\otimes \ket{\phi_\alpha}\bra{\phi_\beta}\otimes\cdots\otimes\mathbb{1}
+\end{align*}
+Its action onto a $M$-particle state has the effect that it takes the partial scalar product of the state with $\phi_\beta$ at all positions, which are, however, equivalent, and correspondingly inserts then at every position of the reduced state, i.e. the now empty positions, the vector $\phi_\alpha$. In other words the action of $A^{(M)}$ is such, that for every summand in \eqref{eq:fock_state} it replaces at every possible position once the vector $\phi_\beta$ by $\phi_\alpha$. If one defines the family $\Phi'$, where one $\phi_\beta$ in $\Phi$ is replaced by a $\phi_\alpha$, the action can therefore be written as 
+\begin{align*}
+    A^{(M)}\ket{\Phi}&\rightarrow\frac{\sqrt{M!}}{\sqrt{n_1!\cdots n_N!}}\,\frac{n_\beta}{M}\,P_\pm^{M-1}\left( \Phi/\{1\cdot\phi_\beta\}\right)\rightarrow \frac{\sqrt{M!}}{\sqrt{n_1!\cdots n_N!}}\,\frac{n_\beta}{M}\,\frac{M!}{(M-1)!}\,P_\pm^{M}\left( \Phi'\right)\\
+    &=\frac{\sqrt{M!}}{\sqrt{n_1!\cdots n_N!}}\,{n_\beta}\,P_\pm^{M}\left( \Phi'\right)=\sqrt{n_\beta\,(n_\alpha+1)}\,\ket{\Phi'}\\
+    &=a_\alpha^\dagger a_\beta\,\ket{\Phi}
+\end{align*}
+In this way one can construct for a generic operator $A_s$ the creation and annihilation operator representation of the lifted Fock space operator as
+\begin{align}\label{eq:fock_single_body}
+    A&=\sum_{i,j=1}^{\text{dim}(\mathfrak{h})}\braket{e_i|A_s|e_j}\,a_i^\dagger a_j
+\end{align}
+This is similar to a basis representation for a single body operator, while avoiding to explicitly write the symmetrization overhead. 
+% To see this let us introduce an explicit basis of the $M$-particle space. Let the dimension of the single-particle space be $N$ for this purpose. There are $\binom{M+N-1}{N-1}$ possibilities to distribute $M$ particles to $N$ states. A basis of the $M$-particle space then includes all distinguishable (anti-)symmetric permutations of these distributions. 
+
+% As the operator itself respects the (anti-)symmetry it is advantageous to organize the basis states into the different regions with respect to the $\binom{M+N-1}{N-1}$ state distributions. The operator $A$ can then be organized into blocks that mediate between these subregions, changing the state distribution into one where one state is replaced by another. But this is exactly what the functions $a_i^\dagger a_j$ do.
+
+For the other type of Fock space operators originating from multi-particle operators, one proceeds in the same way. For a function $B$ from the previous section, one can express
+\begin{align*}
+    B&= \sum_{i_1=1}^{\text{dim}(\mathfrak{h})}\sum_{i_2=1}^{i_1}\cdots\sum_{i_L}^{i_{L-1}}\sum_{j_1=1}^{\text{dim}(\mathfrak{h})}\sum_{j_2=1}^{j_1}\cdots\sum_{j_K=1}^{j_{K-1}}\braket{l_{i_1}\otimes\cdots\otimes l_{i_L}|B_{K,L}|k_{j_1}\otimes\cdots\otimes k_{j_K}} a_{j_1}^\dagger\cdots a_{i_L}^\dagger a_{j_1}\cdots a_{j_K}
+    %\frac{\sqrt{L!\,K!}}{\sqrt{n_{1}!\cdots n_{L}!\,m_{1}!\cdots m_{K}!}}\\\\&\cdot
+\end{align*}
+For an operator $B_{2,0}$ with $K=2$, $L=0$ this takes the explicit form
+\begin{align}\label{eq:fock_2body}
+    B&= \sum_{j_1=1}^{\text{dim}(\mathfrak{h})}\sum_{j_2=1}^{j_1}B_{2,0}\ket{k_{j_1}\otimes k_{i_2}}\,a_{i_1}\,a_{i_2}
+\end{align}
+In order to validate this for the above example, take the lifted operator $D_2$ with
+\begin{align*}
+    D_2&= \sum_{\alpha,\beta=1}^{\text{dim}(\mathfrak{h})}\bra{\phi_\alpha}\bra{\phi_\beta}\\
+    D^{(M)}&= \frac{1}{\sqrt{M(M-1)}}\,\sum_{\alpha,\beta=1}^{\text{dim}(\mathfrak{h})}\,\sum_{i,j=1;\,i\neq j}^M\bigotimes_{k=1}^M \left[\mathbb{1}+\delta_{k,i}\,(\bra{\phi_\alpha}-\mathbb{1})+\delta_{k,j}\,(\bra{\phi_\beta}-\mathbb{1})\right]
+\end{align*}
+where the factor $1/\sqrt{M(M-1)}$ is necessary to achieve a well defined output state. 
+% For $\phi_\alpha=\phi_\beta$ the operator would look like
+% \begin{align*}
+%     D_2&= \bra{\phi_\alpha}\bra{\phi_\alpha}\\
+%     D^{(M)}&= \frac{1}{\sqrt{M(M-1)}}\,\sum_{i,j=1;\,i\neq j}^M\bigotimes_{k=1}^M \left[\mathbb{1}+\delta_{k,i}\,(\bra{\phi_\alpha}-\mathbb{1})+\delta_{k,j}\,(\bra{\phi_\alpha}-\mathbb{1})\right]
+% \end{align*}
+When acting with $D^{(M)}$ on a state, one can exploit the symmetry property of the state in order simplify the calculation%. For both cases one obtains
+\begin{align*}
+    D^{(M)}\ket{\Phi}&=\sqrt{M\,(M-1)}\,\sum_{\alpha,\beta=1}^{\text{dim}(\mathfrak{h})}\bra{\phi_\alpha}\otimes\bra{\phi_\beta}\otimes\mathbb{1}\otimes\cdots\otimes\mathbb{1}\ket{\Phi}\\
+    &=\sum_{\alpha,\beta=1}^{\text{dim}(\mathfrak{h})}\sqrt{M-1}\,\braket{\phi_\alpha|\Phi'}_\text{partial}\quad \quad\quad\text{with }\ket{\Phi'}=\sqrt{M}\,\braket{\phi_\beta|\Phi}_\text{partial}\\
+    &=\sum_{\alpha,\beta=1}^{\text{dim}(\mathfrak{h})} a_\alpha\,a_\beta\,\ket{\Phi}
+\end{align*}
+Both \eqref{eq:fock_single_body} and \eqref{eq:fock_2body} can be written in matrix form after introducing the vector $\mathbf{a}=(a_1,\dots,a_{\text{dim}(\mathfrak{h})})$ and defining appropriate matrices $\mathbf{A}$ and $\mathbf{B}$.
+\begin{alignat*}{2}
+    A = (\mathbf{a}^\dagger)^t\mathbf{A}\,\mathbf{a}\quad\quad&&B = \mathbf{a}^t\mathbf{B}\,\mathbf{a}
+\end{alignat*}
+For the bosonic case these matrices take the form
+\begin{alignat*}{2}
+    \mathbf{A}=\left(\braket{\phi_i|A_s|\phi_j}\right)_{i,j}\quad\quad\quad&&\mathbf{B}=\left(B_{2,0}\ket{\phi_{i}\otimes \phi_{j}}\right)_{i,j}%\,(1+\delta_{i,j})/2\right)_{i,j}
+\end{alignat*}
+
+
+\subsection{Symmetries and Classification}\label{sec:symmetries}
+The classification of topological properties is conducted with respect to three symmetries, which are time-reversal, particle-hole and chiral symmetry. Consider the quadratic Hamiltonian 
+\begin{align*}
+    \mathcal{H}=(\mathbf{a}^\dagger)^t \,H\,\mathbf{a}
+\end{align*}
+where $\mathbf{a}$ is typically a vector of fermionic annihilation operators \cite{ryuTopologicalInsulatorsSuperconductors2010}. In this case the symmetries of the system can be determined by investigating the matrix $H$, where they appear certain properties under unitary or antiunitary transformation. Let ${H}^*$ be the complex conjugation of $H$. Then time-reversal symmetry is expressed by the relation
+\begin{align*}
+    \mathcal{T}H\mathcal{T}&= H\\
+    \text{where}\quad\mathcal{T}&: H\mapsto \mathcal{T}H\mathcal{T}:=U_T^\dagger {H}^* U_T
+\end{align*}
+with an unitary matrix $U_T$. Similarly particle-hole symmetry is defined as
+\begin{align*}
+    \mathcal{C}H\mathcal{C}&= H\\
+    \text{where}\quad\mathcal{C}&: H\mapsto \mathcal{C}H\mathcal{C}:=U_T^\dagger H^* U_T
+\end{align*}
+with an appropriate unitary matrix $U_C$. Chiral symmetry is then defined as the concatenation $\mathcal{S}=\mathcal{T}\cdot\mathcal{C}$. Hence a Hamiltonian is chiral symmetric if there exists an unitary matrix $U_S$ that satisfies
+\begin{align*}
+    U_S^\dagger H U_S = - H
+\end{align*}
+Depending on which of the above symmetries are present and wether the $\mathcal{T}$ and $\mathcal{C}$ square to plus or minus the identity, when they are satisfied, the system can be assigned to one of ten symmetry classes \cite{ryuTopologicalInsulatorsSuperconductors2010}. Each symmetry class exhibit different topological phases depending on the dimension of the system.
+
+
+
+
+
+
+% \subsection{Introduction to topological phases}
+% \subsubsection{Time-reversal symmetry}
+% Time reversal symmetry is represented by an anti-unitary operator $T$. The effect of time-reversal on an operator is the following.
+% \begin{align*}
+%     \hat{O}&\rightarrow T\hat{O}T^{-1},
+% \end{align*} 
+% with $T^{-1}=T^\dagger$, as the norm of vectors has to be conserved. $T$ can be decomposed into two operators $T=\tau K$, where $K$ is the complex conjugation operator acting on everything to the right. $T$ can satisfy one of conditions
+% \begin{align*}
+%     T^2=\pm1
+% \end{align*}
+% For spin-less particles in real space usually $\tau=\text{id}$ and $T^2=1$, whereas for particles with spin $\tau=-i\sigma_y$ can be chosen in real space, which fulfills $T^2=-1$.\\
+% Take a look at the momentum space Hamiltonian without spin degrees of freedom
+% \begin{align*}
+%     H &= \sum_\mathbf{k} H(\mathbf{k})\,a_\mathbf{k}^\dagger a_\mathbf{k}\\
+%     \text{with}\quad a_\mathbf{k}&=\frac{1}{\sqrt{N^d}}\,\sum_\mathbf{R} e^{-i\mathbf{k}\mathbf{R}}\,a_\mathbf{R}
+% \end{align*}
+% Time-reversal transforms the operators according to
+% \begin{align*}
+%     Ta_\mathbf{R}T^{-1}&=a_{\mathbf{R}}\\
+%     \Rightarrow\quad Ta_\mathbf{k}T^{-1}&=a_{-\mathbf{k}}
+% \end{align*}
+% Symmetry regarding time-reversal ($H = THT^{-1}$) has thus the form
+% \begin{align*}
+%     H &= THT^{-1}\\
+%     &= \sum_\mathbf{k} H^*(\mathbf{k})\,a_{-\mathbf{k}}^\dagger a_{-\mathbf{k}}\\
+%     &= \sum_\mathbf{k} H^*(-\mathbf{k})\,a_\mathbf{k}^\dagger a_\mathbf{k}\\
+%     \iff\quad H(\mathbf{k})&= H^*(-\mathbf{k})
+% \end{align*}
+% \subsubsection{Particle-hole symmetry}
+% \subsubsection{Chiral symmetry}
+\subsection{Bulk-boundary correspondence}\label{sec:bulk-boundary}
+The bulk-boundary correspondence states a connection between topological indices, which can be calculated for Hamiltonians defined on an infinite $d$-dimensional lattice, with properties on the edge of a half-space (half-lattice) Hamiltonian. The Hamiltonian of the full space $H$, in the following also called bulk Hamiltonian, is an operator on a single-particle Hilbert space
+\begin{align*}
+    \mathfrak{h}&=\mathbb{C}^N \otimes \ell^2(\mathbb{Z}^d)\\
+    H&:\mathfrak{h}\to\mathfrak{h},
+\end{align*}
+where $\mathbb{Z}^d$ accounts for the lattice and the internal degrees of freedom are represented in $\mathbb{C}^N$. The half-space is simply defined by
+\begin{align*}
+    \tilde{\mathfrak{h}}&=\mathbb{C}^N \otimes \ell^2(\mathbb{Z}^{d-1}\times\mathbb{N})
+\end{align*}
+and one defines the corresponding half-space Hamiltonian $\hat{H}:\tilde{\mathfrak{h}}\to\tilde{\mathfrak{h}}$.
+The bulk-boundary correspondence can come in different mathematical forms \cite{prodanBulkBoundaryInvariants2016}. One particular version relates the Chern number calculated for a band gap of the bulk Hamiltonian to a charge current in the half-space. For two dimensions this correspondence reads \cite{prodanBulkBoundaryInvariants2016,peanoTopologicalEdgeStates2018}
+\begin{align*}
+    -\frac{1}{2\pi}\,\int_{\mathbb{T}^d}\frac{d^dk}{(2\pi^d)}\,\hat{\mathcal{T}}\left(g(\hat{H}_{k_1})\,\nabla_{k_1}\hat{H}_{k_1}\right)&= \text{Ch}_2(P_F)
+\end{align*} 
+Let us disassemble the relation. $\text{Ch}_2(P_F)$ is the Chern number computed for the Fermi projection, which is the projection on the energy bands of the bulk Hamiltonian below the Fermi energy $\mu_F$, whereas the Fermi energy is located in the bulk gap. The chern number is an index which is computed exclusively from the bulk Hamiltonian and takes integer values. The left hand-side of the equation, however, is a property of the boundary Hamiltonian an represents a charge current. $\hat{\mathcal{T}}$ is the trace per unit volume in the direction perpendicular to the boundary and the hats denote boundary operators. $\hat{H}_{k_1}$ is the half-space Hamiltonian transformed into momentum space along the periodic first dimension, whereas $g$ is an arbitrary continuous function with support exclusively in the bulk energy gap. 
+
+Therefore $g(\hat{H}_{k_1})$ is only non-vanishing for any $g$ of this property, if the boundary Hamiltonian has eigenenergies inside the bulk energy gap. Thus for non vanishing bulk chern number, the half-space system must possess energies inside the bulk gap.
+
+On the other hand, if the Fermi level lies inside of a bulk energy gap, one can prove the following property \cite{prodanBulkBoundaryInvariants2016} (Proposition 2.4.10)
+\begin{align*}
+    \abs{\matrixel{x,n}{g(\hat{H})}{y,m}} \le A_M (1+|x-y|)^{-M} e^{-\beta(n+m)}, \quad n,m \in \mathbb{N}, \; x,y \in \mathbb{Z}^{d-1}
+\end{align*}
+here $M$ can be any integer and $A_M$, $\beta$ are strictly positive constants. $n$, $m$ are the positions in the dimension which was cut to half, when introducing the half-space system. From this follows that an eigenstate of $\hat{H}$ with energy inside the bulk gap is localized at the boundary. This can be understood when considering the amplitude of such an eigenstate $\ket{\psi}$ at position $(x,n)$. One can exploit that $g(\hat{H})\ket{\psi}=\alpha\,\ket{\psi}$ with $\alpha\neq0$ for appropriate $g$.
+\begin{align*}
+    \left|\braket{x,n|\psi}\right|&=\frac{1}{|\alpha|}\,\left|\braket{x,n|g(\hat{H})|\psi}\right|=\frac{1}{|\alpha|}\,\left|\sum_{y\in\mathbb{Z}^{d-1},m\in\mathbb{N}}\braket{x,n|g(\hat{H})|y,m}\braket{y,m|\psi}\right|\\&\leq \frac{1}{|\alpha|}\,\sum_{y\in\mathbb{Z}^{d-1},m\in\mathbb{N}}|\braket{x,n|g(\hat{H})|y,m}|\,|\braket{y,m|\psi}|\\
+    &\leq \frac{1}{|\alpha|}\,\sum_{y\in\mathbb{Z}^{d-1},m\in\mathbb{N}} A_M (1+|x-y|)^{-M} e^{-\beta(n+m)} ||\psi||\\
+    &= \frac{||\psi||}{|\alpha|\,(1-e^{-\beta})}\,\sum_{y\in\mathbb{Z}^{d-1}} A_M (1+|x-y|)^{-M} e^{-\beta\,n} 
+\end{align*} 
+If $M\geq d$ is chosen the sum over $y$ converges and one can infer the exponential decay of the eigenstate with distance $n$ from the boundary.
+\begin{align*}
+    \left|\braket{x,n|\psi}\right|\leq C_M\,e^{-\beta\,n}
+\end{align*}  
+This behavior can be made intuitively plausible, if one takes a look at the explicit form of the half-space Hamiltonian
+\begin{align*}
+    \hat{H}&= \Pi_d H \Pi_d^\dagger + \tilde{H}.
+\end{align*}
+Here $\Pi_d$ projects the bulk Hamiltonian on the half-space and $\tilde{H}$ constitutes a correction due to the rise of a boundary, which acts only on a finite range from this edge. Thus, if an eigenstate of the half-space Hamiltonian has significant support away from the boundary inside the half-space bulk, the eigenstate is mainly determined by the bulk-contribution, due to the relative size of bulk and boundary. In consequence the eigenstate is close to an bulk eigenstate of the whole space, where no energies inside the bulk gap are found. The only way that an eigenenergy inside the gap can occur, is that the corresponding eigenstate is mainly localized at the boundary and is mainly influenced by the boundary correction $\tilde{H}$.
+
+In summary these two properties of eigenenergies of the half-space Hamiltonian inside the bulk gap with eigenstates exponentially localized at the boundary are the main characteristics of topological protected non-trivial phases.
+
+\subsection{Bogoliubov-de Gennes Hamiltonian}\label{sec:BdG formalism}
+As stated in \secref{sec:bulk-boundary} about the bulk boundary correspondence the topological properties and there analysis is restricted to single-particle Hamiltonians. A generic Hamiltonian that describes many physical systems and is also relevant for the present thesis is the quadratic Hamiltonian on an infinite lattice with operator vector $\mathbf{a}=(a_1,a_2,\dots)$, written in general form as
+\begin{align}\label{eq:quadratic Hamiltonian}
+\mathcal{H} &= \frac{1}{2}(\mathbf{a}^\dagger)^t h\, \mathbf{a} + \frac{1}{2}\mathbf{a}^t \overline{h}\, \mathbf{a}^\dagger
+  + \frac{1}{2}(\mathbf{a}^\dagger)^t \Delta\, \mathbf{a}^\dagger + \frac{1}{2}\mathbf{a}^t \Delta^\dagger\, \mathbf{a},
+\qquad h=h^\dagger,\quad \Delta=\Delta^t 
+%&= \frac12\,\left( \mathbf{h} + \overline{\mathbf{h}} + \mathbf{\Delta} + \mathbf{\Delta}^\dagger \right)
+\end{align} 
+It can be written in matrix form as
+\begin{align*}
+    \mathcal{H} &= \frac{1}{2}\begin{pmatrix} (\mathbf{a}^\dagger)^t & \mathbf{a}^t \end{pmatrix} \tilde{A} 
+\begin{pmatrix} \mathbf{a} \\ \mathbf{a}^\dagger \end{pmatrix},
+\qquad
+\tilde{A} = \begin{pmatrix} h & \Delta \\ \Delta^\dagger &  \overline{h} \end{pmatrix} 
+%= A^\dagger \ \in\ B(\mathfrak{h}_{ph})
+\end{align*}
+% In the topological framework we want to consider single-particle Hamiltonians, defined on a single particle space $\mathfrak{h} = \mathbb{C}^N \otimes \ell^2(\mathbb{Z}^d)$ where $\mathbb{C}^N$ treats the internal degrees of freedom of each unit cell and $\ell^2(\mathbb{Z}^d)$ represents the lattice structure. One can then define $$\mathbf{h}:\mathfrak{h} \to \mathfrak{h}.$$
+This Hamiltonian is, however, not of the single-particle form due to the coupling terms proportional to $\Delta$, which are two-particle operators. 
+This problem can be circumvented by interpreting the creation part of the stacked operator vector as operators in a hole-space, i.e. hole-annihilation operators and then treating holes and particles as independent degrees of freedom. 
+
+To show how this reinterpretation can be carried out, take for example the last term of the Hamiltonian. It takes two particles and annihilates them. According to \secref{sec:second_quantization} it can be viewed as originating from a bilinear form on the two particle space, reducing the particle number by two 
+\begin{align*}
+    \mathbf{\Delta}^\dagger &: \mathfrak{h}\times\mathfrak{h}\to\mathbb{C}: \ket{\psi}\ket{\phi}\mapsto \mathbf{\Delta}^\dagger\left(\ket{\psi}\ket{\phi}\right)
+\end{align*}
+Plugging in a certain vector $\ket{\psi}$ and leaving the other spot open, we can, however, define a map $\mathbf{\tilde{\Delta}}^\dagger(\ket{\psi}):\mathfrak{h}\to\mathcal{L}(\mathfrak{h},\mathbb{C})\to\mathfrak{h}^*$, where $\mathcal{L}(\mathfrak{h},\mathbb{C})$ is the space of linear maps from $\mathfrak{h}$ to $\mathbb{C}$. But each such map can be represented in the dual space by a vector $\mathcal{L}(\mathfrak{h},\mathbb{C})$$\,\to \mathfrak{h}^*:\mathbf{\Delta}^\dagger(\ket{\psi},\cdot)\mapsto\ket{\tilde{\Delta}^\dagger(\psi)}\in\mathfrak{h}^*$ such that $\mathbf{\Delta}^\dagger\left(\ket{\psi}\ket{\phi}\right) = \braket{\tilde{\Delta}^\dagger(\psi)|\phi}$. The linearity of $\mathbf{\Delta}^\dagger$ results in 
+\begin{align*}
+    \ket{\tilde{\Delta}^\dagger(\lambda\psi)} &= \bar{\lambda}\,\ket{\tilde{\Delta}^\dagger(\psi)}
+\end{align*}
+This makes $\mathbf{\tilde{\Delta}}^\dagger$ an anti-linear operation, instead of the required linear one. This issue can be resolved by introduce a different space $\overline{\mathfrak{h}}$ which possesses a scalar multiplication of the form
+$$\cdot: \mathbb{C}\times\overline{\mathfrak{h}}\to\overline{\mathfrak{h}}: (\lambda,\ket{\varphi})\mapsto \bar{\lambda}\,\ket{\varphi}$$
+By this way one can define a linear operator over single particle Hamiltonians
+\begin{align*}
+    \mathbf{\Delta}_s^\dagger &: \mathfrak{h}\to\overline{\mathfrak{h}}: \ket{\psi}\mapsto \ket{\tilde{\Delta}^\dagger(\psi)}
+\end{align*}
+In a similar way one can define
+\begin{align*}
+    \mathbf{\Delta} &:\mathbb{C}\to \mathfrak{h}\times\mathfrak{h}: 1\mapsto\Delta \ket{\psi}\ket{\phi}\\
+    \leadsto\mathbf{\Delta}_s &: \overline{\mathfrak{h}}\to\mathfrak{h}: \ket{\psi}\mapsto \bra{\psi}\,\mathbf{\Delta}(1)=\Delta\ket{\phi}
+\end{align*}
+where $\mathbf{\Delta}_s$ can be divided into a simple linear map $M:\overline{\mathfrak{h}}\to\mathfrak{h}$ that maps each basis vector $\ket{b}_{\overline{\mathfrak{h}}}$ in $\overline{\mathfrak{h}}$ to the appropriate basis vector $\ket{b}_{\mathfrak{h}}$ in $\mathfrak{h}$, thus $\bar{\lambda}\ket{b}_{\overline{\mathfrak{h}}}\mapsto{\lambda}\ket{b}_{\mathfrak{h}}$, followed by adjunction and multiplication with $\mathbf{\Delta}(1)$. 
+\begin{align*}
+\mathbf{\Delta}_s &: \overline{\mathfrak{h}}\to\mathfrak{h}: \ket{\psi}\mapsto \left(M(\ket{\psi})\right)^\dagger\,\mathbf{\Delta}(1)=\Delta\ket{\phi}\\
+\leadsto \mathbf{\Delta} &:\mathbb{C}\to \mathfrak{h}\times\mathfrak{h}: 1\mapsto M\left(\ket{\psi}_{\overline{\mathfrak{h}}}\right)\mathbf{\Delta}_s(\ket{\psi}_{\overline{\mathfrak{h}}})
+\end{align*}
+On the other hand the operators proportional to $h$ are already of the desired form and can be seen as originating from a single-particle operator. Therefore one interprets the first term of \eqref{eq:quadratic Hamiltonian} as acting on the particle space and originating from
+\begin{align*}
+    \mathbf{h}:\mathfrak{h}\to\mathfrak{h}
+\end{align*}
+and the second term as acting on the hole space and originating from
+\begin{align*}
+    \overline{\mathbf{h}}:\overline{\mathfrak{h}}\to\overline{\mathfrak{h}}
+\end{align*}
+At this state one identify the space $\mathfrak{h}$ with the single-particle space and $\overline{\mathfrak{h}}$ with the single-hole space, where particle and holes are interpreted as independent degrees of freedom. The total space is than represented by the Nambu-spinor $(\ket{\psi}_{\mathfrak{h}},\ket{\varphi}_{\overline{\mathfrak{h}}})$ with particle degrees of freedom $\ket{\psi}$ and hole degrees of freedom $\ket{\phi}$. This lets the effect of such an single-particle Hamiltonian on a Nambu-state be written as
+\begin{align*}
+    \mathcal{H}_s\begin{pmatrix}\ket{\psi}\\\ket{\phi} \end{pmatrix}&=\begin{pmatrix} \mathbf{h} & \mathbf{\Delta} \\ \mathbf{\Delta^\dagger} & \overline{\mathbf{h}} \end{pmatrix} \begin{pmatrix}\ket{\psi}\\\ket{\phi} \end{pmatrix}%\\[2mm]
+    % \text{with}\quad \overline{\mathbf{h}}&:\overline{\mathfrak{h}}\to\overline{\mathfrak{h}}
+\end{align*}
+By defining a basis $B$ of $\mathfrak{h}$ and $C$ of $\overline{\mathfrak{h}}$, one can construct a basis of the Nambu space $D=B\oplus C$. In this way one can lift the just defined single-particle Hamiltonian into Fock space via second quantization. By defining the matrices
+\begin{align*}
+    h'&= \Big( \braket{b_i|\mathbf{h}|b_j} \Big)_{i,j}=h\\
+    \overline{h}'&=\Big( \braket{c_i|\overline{\mathbf{h}}|c_j} \Big)_{i,j}=\overline{h}\\
+    \Delta'&=\Big( \braket{b_i|\mathbf{\Delta}|c_j} \Big)_{i,j}=\Delta\\
+    (\Delta^\dagger)'&=\Big( \braket{c_i|\mathbf{\Delta}^\dagger|b_j} \Big)_{i,j}=\Delta^\dagger
+\end{align*}
+By then defining the vector of annihilation operators $\mathbf{\alpha}=(a(b_1),\dots,a(b_L))$ and $\mathbf{\beta}=(a(c_1),\dots,a(c_L))$, $L=\text{dim}(\mathfrak{h})$, one can write the quadratic Hamilonian in particle-hole form
+\begin{align*}
+    \mathcal{H}&=(\mathbf{\alpha}^\dagger)^t\, h\,\mathbf{\alpha} + (\mathbf{\beta}^\dagger)^t \,\overline{h}\,\mathbf{\beta} + (\mathbf{\beta}^\dagger)^t \,\Delta^\dagger\,\mathbf{\alpha} + (\mathbf{\alpha}^\dagger)^t\, \Delta\,\mathbf{\beta}
+\end{align*}
+
+
+\subsubsection{Momentum space representation}
+The space $\mathfrak{h} = \mathbb{C}^N \otimes \ell^2(\mathbb{Z}^d)$ can be structured by the canonical basis for $\mathbb{C}^N$, denoted as $G$ in the following, combined with a basis for $\ell^2(\mathbb{Z}^d)$. As basis of $\ell^2(\mathbb{Z}^d)$ one can choose all functions $\{f_z|z\in\mathbb{Z}^d\}$ with $f_z: \mathbb{Z}^d\to \mathbb{C}: x\mapsto \delta_{x,z}$, which is the canonical discrete position basis $f_z=:\ket{z}$. For $\overline{\mathfrak{h}}$ one can use the same basis for the postion combined with a basis of $\mathbb{C}^N$ with a different scalar multiplication.
+Each single particle operator can be separated into operators that act on the internal system ($\mathbb{C}^N$) of a unit cell and one, that mediates between unit cells $u^x$. In a generic form one can write an opertor with range $\mathcal{R}$ in the following form. The range is here the set of distances $x$ with non-zero coupling.
+\begin{align*}
+    \mathbf{h}=\sum_{x\in \mathcal{R}} h_x u^x
+\end{align*}
+where $h_x:\mathbb{C}^N\to\mathbb{C}^N$ treats the internal degrees of freedom and $u^x:\ell^2(\mathbb{Z}^d)\to\ell^2(\mathbb{Z}^d):\ket{z}\mapsto\ket{z-x}$ is just the shift operator. The Fourier transform is a map from $\mathfrak{h}$ to the d-dimensional torus $\mathcal{F}:\ell^2(\mathbb{Z}^d)\to\mathbb{T}^d=(-\pi,\pi]\times\cdots\times(-\pi,\pi]$.
+Fourier transforming a state in the braket notation can be written as an operator $\int_{\mathbb{T}^d}^\oplus dk\sum_xe^{-ikx}\, \ket{k}\bra{x}$. With respect to $k$ the sum goes over a continuous parameter space which is indicated by the integral symbol. $\{\ket{k}|k\in\mathbb{T}^d\}$ is here a basis of the d-dimensional torus in the same way as $\{\ket{x}|x\in\mathbb{Z}^d\}$ is a basis for the discrete lattice. By splitting a state in internal and lattice degrees of freedom one can write $\ket{\psi}=\ket{\psi_\text{int}}\ket{\psi_\text{Lat}}\in\mathfrak{h}$, $\ket{\phi}=\ket{\phi_\text{int}}\ket{\phi_\text{Lat}}\in\overline{\mathfrak{h}}$, and as usual $\psi(y)=\ket{\psi_\text{int}}\braket{y|\psi_\text{Lat}}$, where $y$ is the position of a unit cell.
+% where $h_x:\mathbb{C}^N\to\mathbb{C}^N$ treats the internal degrees of freedom and $u^x:\ell^2(\mathbb{Z}^d)\to\ell^2(\mathbb{Z}^d)$ is just the shift operator.
+% Fourier transforming a state $\psi(y)=\ket{\psi_\text{int}}\ket{y_\text{Lat}}\in\mathfrak{h}$, $\phi(y)=\ket{\phi_\text{int}}\ket{y_\text{Lat}}\in\overline{\mathfrak{h}}$, where $y$ is the position of a unit cell, is defined as   
+\begin{alignat*}{2}
+    \mathcal{F}(\psi)(k)&=\braket{k|\mathcal{F}(\psi)}=\sum_y e^{-iky}\psi(y)\quad&&\text{particle}\\
+    \mathcal{F}(\phi)(k)&=\sum_y e^{iky}\phi(y)\quad&&\text{hole}
+\end{alignat*}
+A new basis for $\ket{\psi}_k$ is therefore $G_k:=\{ \ket{g_\text{int}}\ket{k}|g\in G,\;k\in\mathbb{T}^d \}$. One can determine the Fourier transform of the operators by their action on the states.
+\begin{align*}
+    \mathcal{F}(\mathbf{h}\psi)(k)&=\sum_{y,x}e^{-iky}\,h_x u^x \psi(y)\\
+    &=\sum_{y,x}e^{-iky}\,h_x \psi(y-x)\\
+    &=\sum_{z,x}e^{-ikz}e^{-ikx}\,h_x \psi(z)\\
+    &=\sum_{x}e^{-ikx}\,h_x \mathcal{F}(\psi)(k)\\
+    &=\vcentcolon {h}(k)\,\mathcal{F}(\psi)(k)=\vcentcolon {h}(k)\,\psi(k)
+\end{align*}
+As $\overline{{h}}=\sum_x\bar{h}_x u^x$, where the bar means complex conjugation, we can write
+\begin{align*}
+    \mathcal{F}(\overline{\mathbf{h}}\phi)(k)&=\sum_{y,x}e^{iky}\,\bar{h}_x u^x \phi(y)\\
+    &=\sum_{x}e^{ikx}\,\bar{h}_x \mathcal{F}(\phi)(k)=\overline{\sum_{x}e^{-ikx}\,h_x} \mathcal{F}(\phi)(k)\\
+    &= \overline{{h}(k)}\,\phi(k)
+\end{align*}
+For $\mathbf{\Delta}_s=\sum_x\Delta_x u^x$ and $\mathbf{\Delta}_s^\dagger=\sum_x\Delta_x^\dagger u^x$ we find the Fourier transform as
+\begin{align*}
+     \mathcal{F}(\mathbf{\Delta}_s\phi)(k)&=\sum_{y,x}e^{-iky}\,\Delta_x u^x \phi(y)\\
+    &=\sum_{x}e^{-ikx}\,\Delta_x \mathcal{F}(\phi)(-k)\\
+    &= {\Delta}_s(k)\,\phi(-k)\\
+    \mathcal{F}(\mathbf{\Delta}_s^\dagger\psi)(k)&=\sum_{y,x}e^{iky}\,\Delta_x^\dagger u^x \psi(y)\\
+    &=\sum_{x}e^{ikx}\,\Delta_x^\dagger \mathcal{F}(\psi)(-k)=\overline{\sum_{x}e^{-ikx}\,\Delta_x} \mathcal{F}(\psi)(-k)\\
+    &= [{\Delta}_s(k)]^\dagger\,\psi(-k)
+\end{align*}
+If we order the space in such a form that $\ket{\psi}=\int_{\mathbb{}}\oplus_k (\psi(k),\phi(-k))$ one can write the Hamiltonian as block diagonal $\mathcal{H}_s=\oplus_k \mathbf{A_k}$ with
+\begin{align}\label{eq:Fourier Hamiltonian}
+    \mathbf{A_k} = \begin{pmatrix}
+        {h}(k) & {\Delta}_s(k)\\
+        [{\Delta}_s(-k)]^\dagger& \overline{{h}(-k)}
+    \end{pmatrix}= \begin{pmatrix}
+        {h}(k) & {\Delta}_s(k)\\
+        \overline{{\Delta}_s(-k)}& \overline{{h}(-k)}
+    \end{pmatrix}
+\end{align}
+From here one can shift to the second quantized form and lift the operators back into Fock space by introducing the creation and annihilation operators with respect to the basis vectors of $G_k$.
+\begin{align*}
+    &a(\ket{g}\ket{k})=:g_k^p\quad \text{for } \ket{g}\ket{k}\in G_k&&a(\ket{g}\ket{k})=:g_k^h\quad \text{for } \ket{g}\ket{k}\in \overline{G}_k\\
+    &\mathbf{a}_k:=(g_k^p)_{g\in G}&&\mathbf{b}_k:=(g_k^h)_{g\in G}
+\end{align*}
+As the matrices $h(k)$, $\Delta(k)$ are already written in the basis of $G$ one can directly transfer to Fock space by
+\begin{align*}
+    \mathcal{H}=\int_{\Pi_d}^\oplus dk\,\left[ (\mathbf{a}_k^\dagger)^t h(k)\, \mathbf{a}_k + (\mathbf{b}_k^\dagger)^t \overline{h}(k)\, \mathbf{b}_k + (\mathbf{a}_k^\dagger)^t \Delta(k)\,\mathbf{b}_k + (\mathbf{b}_k^\dagger)^t \Delta^\dagger(k)\, \mathbf{a}_k \right]
+\end{align*}
+
+
+
+
+
+
+
+
+
+\subsection{Winding Number}\label{sec:winding number}
+In one dimension the topological index of the bulk as in \secref{sec:bulk-boundary}, for the case that the Hamiltonian is chiral symmetric, is the winding number also called odd chern number. The starting point of such characterisation is usually a quadratic fermionic operator \cite{ryuTopologicalInsulatorsSuperconductors2010}
+\begin{align}\label{eq:Hamiltonian matrix representation}
+    \mathcal{H}=(\mathbf{a}^\dagger)^t \,H\,\mathbf{a}
+\end{align}
+with a vector of fermionic annihilation operators $\mathbf{a}$. The investigation of symmetries and the determination of topological indices can be done from the matrix $H$, which is assumed to be irreducible and might be called Hamiltonian matrix or shortly Hamiltonian in the following.
+\subsubsection{Fermionic systems}
+A chiral symmetric Hamiltonian is defined through the property, that its matrix representation (\eqref{eq:Hamiltonian matrix representation}) anticommutes with a unitary hermitian operator $\Gamma$ as stated in \secref{sec:symmetries}.
+\begin{align}
+    \Gamma H \Gamma = -H \quad \text{with} \quad \Gamma^2 = 1\quad \Gamma\Gamma^\dagger=1.
+\end{align}
+The requirements on $\Gamma$ ensure that it has as eigenvalues only $\{1,-1\}$ which distinguish two sublattices. In the case of equally large sublattices one can choose a basis in which $\Gamma$ is
+\begin{align}
+    \Gamma = \begin{pmatrix}   
+        \mathbb{1} & 0 \\
+            0 & -\mathbb{1} 
+    \end{pmatrix}.
+\end{align}  
+In this basis the Hamiltonia takes the form
+\begin{align}\label{eq:block_off_Ham}
+    H = \begin{pmatrix}
+        0 & h \\
+        h^\dagger & 0
+    \end{pmatrix},
+\end{align}
+where $h$ is, in general, a non-Hermitian matrix. This structure also applies for the matrix in momentum space and allows the definition of a winding number, which characterizes the topological properties of the system. %In the basis of \eqref{eq:block_off_Ham} the chiral operator $\Gamma$ is diagonal and can be written as
+       
+
+If the Hamiltonian is $2\times 2$ dimensional, the winding number can be defined through the decomposition of $H$ in terms of the Pauli matrices
+\begin{align}
+    H =  \mathbf{n}\cdot \boldsymbol{\sigma},
+\end{align}
+where $\mathbf{n}=(n_x,n_y,0)$ is a vector in the $xy$-plane. The winding number is then given by the winding of the vector $\mathbf{n}$ around the origin when traversing the Brillouin zone. Identifying the $xy$-plane of $\mathbf{n}$ with the complex plane, which defines a path $\mathbf{n}(k)\rightarrow\gamma(k)$, the winding number can be calculated through
+\begin{align*}
+    w = \frac{1}{2\pi i} \oint_{\gamma_k}\frac1z\,dz = \frac{1}{2\pi i} \int_\text{BZ} dk \frac{1}{\gamma(k)}\frac{d\gamma(k)}{dk}.
+\end{align*}
+In terms of the Hamiltonian above this reads
+\begin{align*}
+    w= \frac{1}{2\pi i} \int_{\text{BZ}} dk\, \frac{h'(k)}{h(k)}.
+\end{align*}
+Generalizing the winding number to higher dimensional Hamiltonians is possible through the use of the block off-diagonal form. The winding number then reads \cite{maffeiTopologicalCharacterizationChiral2018,schnyderClassificationTopologicalInsulators2008}
+\begin{align*}
+    w = \frac{1}{2\pi i} \int_\text{BZ} dk \,\text{Tr}\left[h^{-1}(k) \partial_kh(k)\right].
+\end{align*}
+Diagonalizing $h$ as $h=S\Lambda S^{-1}$ with the diagonal matrix $\Lambda=\text{diag}(\lambda_1,\lambda_2,...)$ and the invertible matrix $S$, the trace can be rewritten as
+\begin{align*}
+    \text{Tr}\left[h^{-1} \partial_kh\right] &= \text{Tr}\left[S \Lambda^{-1} S^{-1} \partial_k(S \Lambda S^{-1})\right]\\
+    &= \text{Tr}\left[\Lambda^{-1} \partial_k\Lambda + S^{-1}\partial_k S + (\partial_k S^{-1}) S\right]\\
+    \text{Tr}\left[ S^{-1}\partial_k S + S \partial_k S^{-1}\right] &=
+    \text{Tr}\left[\partial_k\,(S S^{-1})\right] = 0,\\
+    \Rightarrow \text{Tr}\left[h^{-1} \partial_kh\right] &= \text{Tr}\left[\Lambda^{-1} \partial_k\Lambda\right] = \sum_i \frac{\partial_k \lambda_i}{\lambda_i} = \partial_k \left(\sum_i \ln(\lambda_i)\right) = \partial_k \ln(\det[h]).
+\end{align*}
+
+% Another useful definition of the winding number is through the so-called $Q$-matrix, which is defined through the projectors onto the eigenstates of the Hamiltonian. As the Hamiltonian is chiral, the eigenvalues come in pairs $\pm E$. We introduce a labeling of the eigenvalues, such that $E_j = -E_{-j}$ with $j=1,2,...,N$ and $N$ being half the dimension of the Hamiltonian. The corresponding eigenstates are labeled accordingly ($\ket{\psi_j}$) and posses the property $\Gamma\ket{\psi_j}=\ket{\psi_{-j}}$. The Q-matrix is defined as 
+% \begin{align*}
+%     Q = \sum_{j=1}^N \left(\ket{\psi_j}\bra{\psi_j} - \ket{\psi_{-j}}\bra{\psi_{-j}}\right).
+% \end{align*}
+% As a consequence of the chiral symmetry, the Q-matrix anticommutes with $\Gamma$ and can therefore be written in block off-diagonal form in the basis, where $\Gamma$ is diagonal, which is also the case in which H is block off-diagonal.
+% \begin{align*}
+%     \Gamma Q \Gamma &= \sum_{j=1}^N \left( \ket{\psi_{-j}}\bra{\psi_{-j}} - \ket{\psi_j}\bra{\psi_j}\right) = -Q\\
+%     \Rightarrow Q &= \begin{pmatrix}
+%         0 & q \\
+%         q^\dagger & 0
+%     \end{pmatrix}
+% \end{align*}
+% The fact that the winding number of the q-matrix is the same as that of $h$ can be shown with the help of the following two properties.
+% \begin{align*}
+%     Q^2 &= 1\quad\Rightarrow \quad q q^\dagger = \mathbb{1}, \quad q^\dagger q = \mathbb{1}\\
+%     QHQ& = H\quad\Rightarrow\quad qh^\dagger q=h^\dagger
+% \end{align*}
+% From the second property follows that $q^\dagger h = h^\dagger q$. Thus $h^\dagger q$ is a hermitian matrix and therefore has no winding number, since the eigenvalues are real. Hence
+% \begin{align*}
+%     0 &= \text{Tr}\left[ q^\dagger (h^\dagger)^{-1} \partial_k (h^\dagger q)\right]\\
+%     &= \text{Tr}\left[q\,q^\dagger\,(h^\dagger)^{-1} \partial_k h^\dagger + h^\dagger (h^\dagger)^{-1}\,q^\dagger \partial_k q\right]\\
+%     \Rightarrow \text{Tr}\left[q^{-1} \partial_k q\right] &= -\text{Tr}\left[(h^\dagger)^{-1} \partial_k h^\dagger\right]\\
+%     &=\text{Tr}\left[h^{-1} \partial_k h\right]
+% \end{align*}
+
+% There is another useful property, for which we consider the basis in which $\Gamma=\sigma_z \otimes \mathbb{1}_N$. This is the same diagonal basis as previously used. In this basis we can represent all eigenvalues of $H$ as a stack of to $N$-component vectors. The eigenvector for negative energies is written as
+% \begin{align*}
+%     \ket{\psi_{i}^-}=\frac{1}{\sqrt{2}}\begin{pmatrix}
+%         \ket{h_{1i}} \\
+%         \ket{h_{2i}}
+%     \end{pmatrix}\quad i\in\{1,\dots,N\}
+% \end{align*}
+% Because of the chirality of the Hamiltonian the eigenvector with positive energy is already determined by this choice and reads
+% \begin{align*}
+%     \ket{\psi^+_{i}}=\frac{1}{\sqrt{2}}\begin{pmatrix}
+%         \ket{h_{1i}} \\
+%         -\ket{h_{2i}}
+%     \end{pmatrix}
+% \end{align*}
+% The matrix $Q$ is represented in the following form
+% \begin{align*}
+%     Q&=\sum_i\begin{pmatrix}
+%         0 & \ket{h_{1i}}\bra{h_{2i}} \\
+%         \ket{h_{2i}}\bra{h_{1i}} & 0
+%     \end{pmatrix}\\
+%     \Rightarrow\quad q&= \sum_i\ket{h_{1i}}\bra{h_{2i}}
+% \end{align*}
+% If we now compute the kernel of the winding number with respect to $q$ we get
+% \begin{align*}
+%     \text{Tr}[q^\dagger\partial_k q]&= \text{Tr}\left[ \sum_{i,j}\ket{h_{2i}}\bra{h_{1i}}\partial_k\,\left( \ket{h_{1j}}\bra{h_{2j}}\right) \right]\\
+%     &=\sum_{i,j}\text{Tr}\left[\ket{h_{2i}}\bra{h_{1i}}\left( \partial_k\ket{h_{1j}}\right)\,\bra{h_{2j}} \right]+\sum_{i,j}\text{Tr}\left[ \ket{h_{2i}}\bra{h_{1i}}\ket{h_{1j}}\,\left(\partial_k \bra{h_{2j}}\right) \right]\\
+%     &=\sum_{i}\bra{h_{1i}}\left( \partial_k\ket{h_{1i}}\right)+\sum_{i} \left(\partial_k \bra{h_{2i}}\right)\ket{h_{2i}} 
+% \end{align*}
+% When computing the winding number the second term contributes with a minus sign compared to its complex conjugated self, i.e.
+% \begin{align*}
+%     \int_{\text{BZ}} dk\,\left(\partial_k \bra{h_{2i}}\right)\ket{h_{2i}}&=  -\int_{\text{BZ}} dk\, \bra{h_{2i}}\left(\partial_k\ket{h_{2i}}\right)
+% \end{align*}
+% Thus the winding number reads
+% \begin{align*}
+%      w&= \frac{1}{2\pi i} \int_{\text{BZ}} dk\,\text{Tr}[q^\dagger\partial_k q]\\
+%      &= \frac{1}{2\pi i} \,\sum_i\int_{\text{BZ}} dk\,\left(\bra{h_{1i}} \partial_k\ket{h_{1i}}-\bra{h_{2i}}\partial_k \ket{h_{2i}}\right)
+% \end{align*}
+% This can be expressed with respect to the full eigenvectors of the Hamiltonian via
+% \begin{align*}
+%     w&= \frac{1}{\pi i}  \sum_i\int_{\text{BZ}} dk\,\bra{\Gamma\psi^-_i}\partial_k\ket{\psi^-_i}\\
+%     &= \frac{1}{\pi i}  \sum_i\int_{\text{BZ}} dk\,\bra{\psi^+_i}\partial_k\ket{\psi^-_i}\\
+%     &= \frac{1}{2\pi i}  \sum_i\int_{\text{BZ}} dk\,\left(\bra{h_{1i}} \partial_k\ket{h_{1i}}-\bra{h_{2i}}\partial_k \ket{h_{2i}}\right)
+% \end{align*}
+% The quantity $\sum_i\bra{\Gamma\psi^-_i}\partial_k\ket{\psi^-_i}$ can be related to a polarisation \cite{mondragon-shemTopologicalCriticalityChiralSymmetric2014}.
+
+\subsubsection{Topological indices for bosonic systems}
+For bosonic systems a topological analysis can also be performed for quadratic BdG Hamiltonians \cite{peanoTopologicalEdgeStates2018}. In this case one also resorts to the single-particle Hamiltonian, in which there is in principle no distinction between fermions and bosons. However the dynamics of the intire system are of course bosonic, which has to be somehow incorporated into the single-body analysis. For this purpose one considers the matrix form of the BdG Hamiltonian.
+ \begin{align*}
+    \mathcal{H} &= \frac{1}{2}\begin{pmatrix} (\mathbf{a}^\dagger)^t & \mathbf{a}^t \end{pmatrix} \tilde{A} 
+\begin{pmatrix} \mathbf{a} \\ \mathbf{a}^\dagger \end{pmatrix},
+\qquad
+\tilde{A} = \begin{pmatrix} h & \Delta \\ \Delta^\dagger &  \overline{h} \end{pmatrix} 
+%= A^\dagger \ \in\ B(\mathfrak{h}_{ph})
+\end{align*}
+%with a bosonic annihilation vector of the particle-hole space $\mathbf{a}=(a_1,\dots,a_L,a_1^\dagger,\dots,a_L^\dagger)$. 
+% The equation of motion for the annihilation operators is, however, not given by 
+% \begin{align*}
+%     \frac{d}{dt}\,\mathbf{a}=-i\,A\,\mathbf{a},
+% \end{align*}
+% as it would be in the fermionic case. But instead the Heisenberg equations of motion result in
+The equations of motion for the annihilation operators are given by
+\begin{align}\label{eq:Heisenberg}
+    \frac{d}{dt}\,\mathbf{a}=i\left[\mathcal{H},\mathbf{a}\right]=-i\,H\,\mathbf{a},
+\end{align}
+with dynamical matrix 
+\begin{align*}
+    H = \begin{pmatrix} h & \Delta \\ -\Delta^\dagger &  -\overline{h} \end{pmatrix} 
+\end{align*}
+As argued in \cite{peanoTopologicalEdgeStates2018} it is the eigenenergies and eigenstates of this matrix that determine the propagation of the system and hence the topological indices have to be computed with respect to this matrix, or more precisely for the single-particle Hamiltonian
+\begin{align*}
+    \mathcal{H}_s&=\begin{pmatrix} \mathbf{h} & \mathbf{\Delta} \\ -\mathbf{\Delta^\dagger} & -\overline{\mathbf{h}} \end{pmatrix} 
+\end{align*}
+In order to compute the winding number one proceeds like in the fermionic case and use the formalism for the matrix $H$, which can be generated by the operation 
+\begin{align}\label{eq:H-def}
+    H= JA\qquad \text{with }J=\begin{pmatrix}   
+        \mathbb{1} & 0 \\
+            0 & -\mathbb{1} 
+    \end{pmatrix}
+\end{align}
+$H$ is not self-adjoint and has not necessarily real eigenvalues. Due to \eqref{eq:Heisenberg} imaginary eigenvalues can lead to non-stable dynamics. Therefore one is restricted to dynamical matrices $H$ with real spectrum in order to perform a topological analysis. \eqref{eq:H-def} can also be stated as $H$ being $J$-self-adjoint on a Krein space \cite{peanoTopologicalEdgeStates2018}, i.e.
+\begin{align*}
+    H^\dagger J = A J^2 = A = J H
+\end{align*}
+One can now define a winding number for the case of $H$ being chiral symmetric, i.e. there is unitary transformation $U$ into a certain basis where $H$ is block-off diagonal.
+
+
+
+
+
+
+\begin{align*}
+    U H_k U^\dagger &= \begin{pmatrix}
+        0 & S\\
+        T & 0
+    \end{pmatrix}=\vcentcolon H'
+\end{align*}
+The $J$ matrix transforms under $U$ to $J'$, which is still hermitian and squares to the identity. Setting 
+\begin{align*}
+    J'&= \begin{pmatrix}
+        A & B\\
+        B^\dagger & C
+    \end{pmatrix}
+\end{align*}
+one can write the property of $J$-self-adjointness explicitly as
+\begin{align*}
+    H'^\dagger J' &= J'\,H'\\
+    \Leftrightarrow \quad \begin{pmatrix}
+        T^\dagger B^\dagger & T^\dagger C\\
+        S^\dagger A & S^\dagger B
+    \end{pmatrix}&= \begin{pmatrix}
+        B\,T & A\,S\\
+        C\,T & B^\dagger S
+    \end{pmatrix}\\
+    \Leftrightarrow\quad S &= A^{-1}T^\dagger C \\
+    T &= B^{-1}T^\dagger B^\dagger\\
+    S &= (B^\dagger)^{-1} S^\dagger B
+\end{align*}
+The equation $S = A^{-1}T^\dagger C$ gives the insight that calculating the winding with $S$ or $T$ is equivalent. This becomes clear when one remembers the definition of the winding number for a hermitian block-off-diagonal matrix with blocks $h$ and $h^\dagger$, i.e. 
+\begin{align*}
+    w = \frac{1}{2\pi i} \int_\text{BZ} dk \,\text{Tr}\left[h^{-1}(k) \partial_kh(k)\right].
+\end{align*}
+Investigating the kernel of the integral when replacing $h$ by $S$, one can put the winding of the two blocks in relation.
+\begin{align*}
+    \text{Tr}\left[ S^{-1}\partial_k S  \right]&= \text{Tr}\left[ C^{-1}(T^\dagger)^{-1}A\,\partial_k \left( A^{-1}T^\dagger C \right)  \right]\\
+    &=  \text{Tr}\left[ (T^\dagger)^{-1}\partial_k T^\dagger  \right],
+\end{align*}
+as $A$ and $C$ are independent of $k$. This results in a winding number of $w(S)=-w(T)$, which is the same relation as between the hermitian blocks ($w(h)=-w(h^\dagger)$). Consequently the winding number is well defined. 

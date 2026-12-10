@@ -1,0 +1,553 @@
+\chapter{Topological Classification of motional modes in Rydberg atom arrays}
+The possibility of trapping atoms in optical tweezers and arranging them in arbitrary geometries has inspired the investigation of various topological properties in such arrays. In this thesis the target of the investigation lies on the motional modes of the atoms in the array. As the atoms move in the harmonic oscillator potential of the tweezer, the interaction between atoms, which are distance dependent, also change. This leads to a coupling between the motional modes of the atoms. In this work the atoms will occupy Rydberg states leading to dipole-dipole or van der Waals interactions. There are two regimes of interest, which behave in a different way. If the trapping strength is much larger than the interaction, the generation of additional motional excitations is suppressed, and only hopping of motional excitations between sites takes place. Thus topological classification can exploit the single particle property of the dynamics. In the complementary regime the excitation number is not conserved and one has to deploy a bosonic formalism for the topological classification, via the Bogoliubov de Gennes (BdG) picture, discussed in the previous chapter. In the next section it is briefly discussed why both regimes can be implemented in Rydberg atom arrays.
+
+\section{Introduction of different parameter/dynamical regimes}
+Important for the presence or absence of motional excitation number conservation is the ratio of interaction strength $V$ to trap strength $\omega$. The lifetime of the Rydberg states $T$, however, sets a lower bound on the interaction strength, as the dynamics induced by the interaction has to be faster than the lifetime of the Rydberg state, in order to be observed. For the regime, in which the motional excitation number is conserved, the trap strength has to be much larger than the interaction which in turn has to be much larger than this lower bound. In the following I will discuss the relevant energy scales and show that both regimes can be implemented in Rydberg atom arrays.
+
+The lifetimes for conventional Rydberg states can reach up to several hundred $\mu$s. For Circular Rydberg states lifetimes up to $10\,$ms have been reported \cite{pultineviciusLonglivedGiantCircular2026}.  Correspondingly the lower bound for the interaction strength is located at $V\gtrsim10\cdot1/T\sim100\,$Hz, when using circular Rydberg states. This is a rough and rather arbitrary estimate for the case where one is not interested in long dynamics. With the trap strength of above mentioned dimension, the conditions of conserved motional excitation number can be satisfied at the same time if $V\ll\omega/2\pi\sim100\,$kHz.
+% In both cases the trap depth ($\omega$) can have values of a $\sim100\,$kHz.
+Taking for example the dipole-transition between the circular Rydberg states $\ket{79C}$ and $\ket{80C}$ of Strontium88, one can reach dipole matrix elements of $\sim4.5\cdot10^3\,e\,a_0$, corresponding to interaction strength between motional modes of $\sim5\,$kHz at a distance of $7.7\,\mu$m. With its steep $\sim1/r^5$ dependence, the interaction can be tuned over a wide range by changing the distance between the tweezers.
+%     1/T\sim100\,\text{Hz} \ll V \ll \omega/2\pi\sim100\,\text{kHz}
+% \end{align*}
+% Reaching life times of circular Rydberg states of $20\,$ms and trap frequencies of $500\,$kHz seems to be feasible, which would allow a good separation of time scales of a factor $100$ each.
+% can be easily met, as the interactions between Rydberg atoms can be tuned in wide range from kHz to GHz. Due to this large flexibility in the interaction strength, also the complementary regime of non-conserved motional excitation number can be realized. In the following I will derive the effective Hamiltonian for the motional modes.
+
+
+\section{Model}\label{sec:model derivation}
+For the topological analysis a model will be used, that only takes motional degrees of freedom into account. This can be achieved by assuming that all atoms are in the same internal state. %, and the interaction doesn't couple different states. 
+The resulting interaction is a van der Waals interaction for atoms in Rydberg states or a dipole-dipole interaction if the Rydberg states are mixed by an external field. I will keep the form of the interaction general in the following derivation. The system consists of $N$ atoms, which are trapped in optical tweezers with centers $\{\mathbf{R}_l\}_{l\in\{1,\dots,N\}}$. The Hamiltonian that describes the model consists of the harmonic trap potential part $\mathcal{H}_0$ and an interaction part $\mathcal{H}_I$, that depends on the position of the atoms.
+\begin{align*}
+    \mathcal{H} &= \mathcal{H}_0 + \mathcal{H}_I(\{{\mathbf{R}}_l\})\\
+    \text{with}\quad\mathcal{H}_I(\{{\mathbf{R}}_l\}) &= \half \,\sum_{i,j}V_{i,j}(\{{\mathbf{R}}_l\})\,n_i n_j\\
+    \text{where}\quad V_{i,j}(\{{\mathbf{R}}_l\})&=V({\mathbf{R}}_i,{\mathbf{R}}_j)
+\end{align*}
+The operators $n_i$ are the projectors on the internal state of the $i$th atom. As all atoms are assumed to be in the same internal state, the $n_i$ become redundant and can be dropped. The interaction Hamiltonian then reads
+
+\begin{align*}
+    \mathcal{H}_I(\{{\mathbf{R}}_l\}) = \sum_{i,j;\;i> j}V_{i,j}(\{{\mathbf{R}}_l\})
+\end{align*}
+The $V_{i,j}$ are formally functions of all positions $\{{\mathbf{R}}_l\}$, i.e $V_{i,j}(\{{\mathbf{R}}_l\})$. But of course they only depend on ${\mathbf{R}}_i$ and ${\mathbf{R}}_j$, i.e.
+\begin{align*}
+    \frac{\partial\,V_{i,j}}{\partial {\mathbf{R}}_l } = 0\quad\text{if}\:i\neq l\neq j
+\end{align*}
+The displacements of the atoms from the tweezer centers  $\{\delta\mathbf{R}_l\}$ are assumed to be small compared to the distance between the tweezers, which justifies a Taylor expansion of the interaction potential to second order. As shown in \appref{appendix:derivation_Hamiltonian} this leads to an interaction Hamiltonian of the form
+\begin{align*}
+    \mathcal{H}_I(\{\mathbf{R}_l+\delta\mathbf{R}_l\})&=\sum_n\frac{\partial \mathcal{H}_I(\{\mathbf{R}_l\})}{\partial \mathbf{R}_i}\,\delta\mathbf{R}_i + \sum_{i,j}U_{i,j}\,\delta\mathbf{R}_i\,\delta\mathbf{R}_j
+\end{align*}
+with
+\begin{equation}\label{eq:U-matrix}
+\begin{aligned}
+    U_{i,j}&=
+        \frac12\,\frac{\partial^2 V_{i,j}(\{\mathbf{R}_l\})}{\partial \mathbf{R}_i\partial\mathbf{R}_j}\quad\text{if}\:i\neq j\\
+    U_{i,i} &= \frac12\,\sum_{j;\,j\neq i}\frac{\partial^2 V_{i,j}(\{\mathbf{R}_l\})}{\partial \mathbf{R}_i^2}
+\end{aligned}
+\end{equation}
+In order to allow for a quantum mechanical description of the displacements $\delta\mathbf{R}_l$ are treated as operators.\hfill\newpage
+
+% \section{No particle number conservation}
+% Even for a bosonic system a topological classification with respect to the Altland-Zirnbauer symmetry classes is possible. As discussed in \secref{sec:BdG formalism}, the concept of holes has to be introduced by rewriting the Hamiltonian in a BdG form. For this it is, however, necessary  that the Hamiltonian is quadratic in the displacements. The linear term originating from the first order expansion of the interaction potential however breaks this condition. In order to remove this term, the trap centers can be redefined, such that the linear term vanishes. For this purpose the displacement operators are shifted by constant vectors $\{\delta\mathbf{R}_l\}=\{\delta\tilde{\mathbf{R}}_l+\mathbf{\Delta}_l\}$. 
+% In the following I will treat the 1D case and the interaction is assumed to be of the dipole-dipole type, i.e.
+% \begin{align}\label{eq:dipole interaction}
+%     V_{dd}(\mathbf{r}) &= \frac{\expval{d}^2}{4\pi\varepsilon_0\,r^3}\,\left(1-3\,(\hat{\mathbf{r}}\cdot \hat{\mathbf{d}})^2\right)=\vcentcolon V(r)\,f(\hat{\mathbf{r}})=V(a)\,\frac{a^3}{r^3}\,f(\hat{\mathbf{r}})\\
+%     \frac{\partial V_{dd}}{\partial r_\alpha} &=\frac{\expval{d}^2}{4\pi\varepsilon_0\,r^3}\,\frac1r\,\left( -3\,\frac{ r_\alpha}{r} + 15\,\frac{ r_\alpha }{r}(\hat{\mathbf{r}}\cdot \hat{\mathbf{d}})^2 - 6\,\hat{d}_\alpha\, (\hat{\mathbf{r}}\cdot \hat{\mathbf{d}}) \right)=\vcentcolon \frac{V(r)}{r}\,g(\hat{\mathbf{r}})=\frac{V(a)}{a}\,\frac{a^4}{r^4}\,g(\hat{\mathbf{r}})\\
+%     \frac{\partial^2 V_{dd}}{\partial r_\alpha \partial r_\beta}  &= \frac{\expval{d}^2}{4\pi\varepsilon_0\,r^3}\,\frac1{r^2}\,\left[\delta_{\alpha\beta}\left(-3 + 15\, (\hat{\mathbf{r}}\cdot \hat{\mathbf{d}})^2\right)- 6\,\hat{d}_\alpha \hat{d}_\beta +30\, \frac{\hat{d}_\alpha r_\beta + \hat{d}_\beta r_\alpha}{r}\,(\hat{\mathbf{r}}\cdot \hat{\mathbf{d}}) + 15\,\frac{r_\alpha r_\beta}{r^2} \left(1  - 7\, (\hat{\mathbf{r}}\cdot \hat{\mathbf{d}})^2\right)\right]\notag\\
+%     &=\vcentcolon \frac{V(r)}{r^2}\,c(\hat{\mathbf{r}})=\frac{V(a)}{a^2}\,\frac{a^5}{r^5}\,c(\hat{\mathbf{r}})
+% \end{align}
+% In the above equations $d$ is the dipole operator, $a$ is the distance between the tweezers and $\mathbf{r}=\mathbf{R}_2-\mathbf{R}_1$ is the distance vector between two atoms. The hat symbol denotes vectors with unit norm. 
+% In combination with the harmonic trap potential this leads to a Hamiltonian for the shifted displacements $\{\delta\tilde{\mathbf{R}}_l\}$ of the form
+% \begin{align*}
+%     {\mathcal{H}}(\{\delta\tilde{\mathbf{R}}_l\})&= \sum_i\frac{\mathbf{P}_i}{2m} +\sum_i \frac12 m \omega^2 \,(\delta\tilde{\mathbf{R}}_i+\mathbf{\Delta}_i)^2+ \sum_i\frac{\partial \mathcal{H}_I(\{\mathbf{R}_l\})}{\partial \mathbf{R}_i}\,(\delta\tilde{\mathbf{R}}_i+\mathbf{\Delta}_i) + \sum_{i,j}(\delta\tilde{\mathbf{R}}_i+\mathbf{\Delta}_i)\,U_{i,j}\,(\delta\tilde{\mathbf{R}}_j+\mathbf{\Delta}_j)\\
+%     &= \sum_i\frac{\mathbf{P}_i}{2m} +\sum_i \frac12 m \omega^2 \,\delta\tilde{\mathbf{R}}_i^2  + \sum_{i,j}\delta\tilde{\mathbf{R}}_i\,U_{i,j}\,\delta\tilde{\mathbf{R}}_j + \sum_i\left(\frac{\partial \mathcal{H}_I(\{\mathbf{R}_l\})}{\partial \mathbf{R}_i} +\sum_j\,\left( 2\, U_{j,i} + m\omega^2\,\delta_{ij}\right)\,\mathbf{\Delta}_j  \right)\,\delta\tilde{\mathbf{R}}_i,
+% \end{align*}
+% where $\mathbf{P}_i$ are the momentum operators of the atoms. In the second line all constant terms have been dropped.
+
+% Thus the linear term can be removed by choosing the shift vectors $\{\mathbf{\Delta}_l\}$ such that 
+% \begin{align*}
+%     \left(\frac{\partial \mathcal{H}_I(\{\mathbf{R}_l\})}{\partial \mathbf{R}_i} +\sum_j\,\left( 2\, U_{j,i} + m\omega^2\,\delta_{ij}\right)\,\mathbf{\Delta}_j  \right)= 0 \quad\forall i
+% \end{align*}
+% \begin{figure}[H]
+%     \hspace*{-2cm}
+%     \includegraphics{pictures/quadratic_completion2.pdf}
+%     \caption{\textbf{Scheme for completing the square.} The addition of a quadratic and a linear function results in a displacement of the parabola. This is also true for the superposition of trap and interaction potential for small displacements from trap center, where the second order is a good approximation.}
+%     % \label{fig:tuning_first_order_to_zero}
+% \end{figure}
+% % whereas
+% % \begin{align*} \frac{\partial H_I(\{\mathbf{R}_l\})}{\partial \mathbf{R}_i} &= \sum_{n,m;\,n<m}\frac{\partial V_{n,m}(\mathbf{R}_n,\mathbf{R}_m)}{\partial \mathbf{R}_i}\,(\delta_{i=n}+\delta_{i=m})\\
+% % &= \sum_{m;\,i<m}\frac{\partial V_{i,m}(\mathbf{R}_m-\mathbf{R}_i)}{\partial \mathbf{R}_i} + \sum_{n;\,n<i}\frac{\partial V_{n,i}(\mathbf{R}_i-\mathbf{R}_n)}{\partial \mathbf{R}_i}\\
+% % &= \sum_{m;\,i<m}\frac{\partial V_{i,m}(\mathbf{R}_m-\mathbf{R}_i)}{\partial \mathbf{r}_{i,m}} - \sum_{n;\,n<i}\frac{\partial V_{n,i}(\mathbf{R}_i-\mathbf{R}_n)}{\partial \mathbf{r}_{n,i}}
+% % \end{align*}
+% % with $\mathbf{r}_{i,j}=\mathbf{R}_j-\mathbf{R}_i$. By defining
+% By defining the following dimensionless quantities
+% \begin{align*}
+%     \tilde{g}_i&\vcentcolon=\frac{a}{V(a)}\,\frac{\partial H_I(\{\mathbf{R}_l\})}{\partial \mathbf{R}_i}\\
+%     {U}_{i,j}'&\vcentcolon=\frac{a^2}{V(a)}\, 2\, U_{j,i} 
+% \end{align*}
+% the condition for the shift can be written as
+% \begin{align*}
+%      \frac{V(a)}{a}\,G_i\vcentcolon=\frac{V(a)}{a}\,\left(\tilde{g}_i +\sum_jW_{ij}\,\frac{{\Delta}_j}{a}  \right)\vcentcolon=\frac{V(a)}{a}\,\left(\tilde{g}_i +\sum_j\,\left( {U}_{j,i}' + \frac{m\omega^2 a^2}{V(a)}\,\delta_{ij}\right)\,\frac{{\Delta}_j}{a}  \right)= 0 \quad\forall i
+% \end{align*}
+% Here $\tilde{g}$ and ${U}'$ are dimensionless and the the term $m\omega^2 a^2/[V(a)\,\text{max}(U')]=\vcentcolon m\omega^2/V_\text{max}$ chosen of order $0.01$-$10$. Now I use the two free parameters $h$ and the angle $\varphi_d$ of the dipole moment $\hat{\mathbf{d}}$ to set $G_i$ close to zero for different values of $b$. Close to zero means here that max$(|G_i|)$ compared to $\sqrt{\hbar/(2m\omega)}\,\text{max}(U')/a$ is small. Here $\sqrt{\hbar/(2m\omega)}/a\sim10^{-3}$ is the displacement from a single motional excitation in units of $a$.
+% \begin{figure}[H]
+%     \hspace*{-2cm}
+%     \includegraphics{pictures/tuning_first_order_to_zero4.pdf}
+%     \caption{\textbf{Parameters for negligible first order.} For different values of $m\omega^2$ the parameters $h$ and $\varphi_d$ are tuned such that the first order is negligible. The color code indicates the value of $m\omega^2/V_\text{max}$. The resulting ratio between first and second order is shown in panel a) for all considered values of $m\omega^2/V_\text{max}$ $0.01$, $0.8$, $4$ and $10$. As an example the optimal parameters $h$ and $\varphi_d$ for $m\omega^2/V_\text{max}=4$ are shown in panel b) and c). The maximal shift of the trap center necessary to eliminate the first order is shown in panel e), while panel d) shows that size of the shift is mainly determined by the ratio between $\tilde{g}$ and $W$. For the calculations a chain length of 8 atoms was used.}
+%     \label{fig:tuning_first_order_to_zero}
+% \end{figure}
+% % \hfill\newpage
+% \begin{figure}[h]
+%     \hspace*{-2cm}
+%     \includegraphics{pictures/Deltas4.pdf}
+%     \caption{\textbf{Trap center shift.} For $m\omega^2=10\,V_\text{max}$ the shift of the trap center for each site, that tunes the linear order to zero, is shown. The length of the chain is taken as 8 atoms.}
+%     \label{fig:tuning_first_order_to_zero_displacements}
+% \end{figure}
+% \figref{fig:tuning_first_order_to_zero} and \figref{fig:tuning_first_order_to_zero_displacements} tell us that the $\Delta$-displacements are of order $10^{-2}$, an order of magnitude bigger than the single motional mode displacement. Nevertheless the shift is small compared to the atomic distance $a$, which allows us to stick to the assumption of a periodic lattice. The shifts get smaller with increasing trap frequency. By eliminating the linear order, the Hamiltonian takes a quadratic form in the displacement and can hence be written as
+% \begin{align*}
+%     \mathcal{H}&=\sum_i\frac{\mathbf{P}_i}{2m} +\sum_i \frac12 m \omega^2 \,\delta\tilde{\mathbf{R}}_i^2  + \sum_{i,j}\delta\tilde{\mathbf{R}}_i\,U_{i,j}\,\delta\tilde{\mathbf{R}}_j 
+% \end{align*}
+% In second quantized from where I write the momentum and displacement operators in terms of creation and annihilation operators
+% \begin{align*}
+%     \delta\tilde{\mathbf{R}}_i &= \sqrt{\frac{\hbar}{2m\omega}}\,(a_i + a_i^\dagger)\\
+%     \mathbf{P}_i &= i\,\sqrt{\frac{\hbar m\omega}{2}}\,(a_i^\dagger - a_i)
+% \end{align*} 
+% the total Hamiltonian reads
+% \begin{align*}
+%     \mathcal{H} &= \sum_i \hbar\omega\,a_i^\dagger a_i +\frac{\hbar}{2m\omega}\, \sum_{i,j} U_{i,j}\,\left(a_i\,a_j + a_i^\dagger a_j + a_i\,a_j^\dagger + a_i^\dagger a_j^\dagger \right)\\
+%     &= \mathbf{a}^\dagger\,A\,\mathbf{a}
+% \end{align*}
+% with $\mathbf{a}=(a_1,\dots,a_N,a_1^\dagger,\dots,a_N^\dagger)$ the vector of operators and a coupling matrix $A$, which establishes the BdG form of the Hamiltonian and has itself the following structure
+% \begin{align*}
+%     A &= \frac{\hbar}{2m\omega}\,\begin{pmatrix}
+%        \bar{U} & U \\
+%        U & \bar{U}
+%     \end{pmatrix}\\
+%     \text{with}\quad \bar{U}&= U+m\omega^2.
+% \end{align*}
+% % This allows for a topological characterization of the bosonic system, acording to \cite{peanoTopologicalEdgeStates2018}. A first step is to consider the Heisenberg equations of motion for the operators which read %In order to understand the significance of the constant shift, one has to take into account the physical properties of the system. The Rydberg atoms, which have lifetimes up to $\sim200\,\mu$s, are trapped in optical tweezers of trap frequency up to $\sim2\,$MHz. This implies that one has to implement an Hamiltonian that induces non-trivial dynamics within the lifetimes of the atoms. Responsible for non-trivial dynamics is the U-matrix. Thus the interaction strength has to be at least as big as the trap frequency, i.e. $|U|\geq m\omega^2$. 
+
+
+% % \begin{align*}
+% %     \frac{d}{dt}\,{a}_j &= i\,([H,{a}_j]) = -i\, \hbar\omega a_j - i\,\frac{\hbar}{2m\omega}\,\sum_n \left(U_{j,n}\,a_n + U_{n,j}\,a_n + U_{j,n}\,a_n^\dagger + U_{n,j}\,a_n^\dagger\right) \\
+% %     &= -i\, \hbar\omega a_j -i\,\frac{\hbar}{m\omega}\,\sum_n \left(U_{j,n}\,a_n + U_{j,n}\,a_n^\dagger \right) = -2\,i\,(A\,\vec{a})_j\\
+% %     %
+% %     \frac{d}{dt}\,{a}^\dagger_j &= i\,([H,{a}^\dagger_j]) = i\, \hbar\omega a_j^\dagger  +i\,\frac{\hbar}{2m\omega}\,\sum_n \left(U_{j,n}\,a_n + U_{n,j}\,a_n + U_{j,n}\,a_n^\dagger + U_{n,j}\,a_n^\dagger\right) \\
+% %     &=  2\,i\,(A\,\vec{a})_{j+N}\\
+% % \end{align*}
+% % This lets one write the equations of motion in a different form
+% The dynamical matrix is then given by
+% \begin{align*}
+%     % \Rightarrow\quad \frac{d}{dt}\,\vec{a} &= -i\, H \,\vec{a}\\
+%     % \text{where}\quad 
+%    {H} &= \frac{\hbar}{m\omega}\,\begin{pmatrix}
+%        \bar{U} & U \\
+%        -U & -\bar{U}
+%        \end{pmatrix}
+%     %    =\vcentcolon \begin{pmatrix}
+%     %     h & \Delta\\
+%     %     -\Delta & -h
+%     %    \end{pmatrix}
+% \end{align*}
+% As it is a real matrix, it is time reversal symmetric. Particle-hole symmetry is also fulfilled, as $ \overline{H}=-\Sigma_x\, H \,\Sigma_x$ with 
+% \begin{align*}\Sigma_x=\begin{pmatrix}
+%     0 & \mathbb{1}\\
+%     \mathbb{1} & 0
+% \end{pmatrix}\end{align*}
+% Consequently it is then also chiral symmetric, as $ H =-\Sigma_x\, H \,\Sigma_x$. This puts the system in the BDI symmetry class, which allows for a topological characterization in one dimension. 
+% Since $H$ is not hermitian one has to investigate its spectrum for dynamical stability, i.e. no complex eigenenergies are allowed. \figref{fig:spectrum_BdG} shows that for small trapping depth compared to the phonon interactions always large imaginary contributions to the eigenvalues are observed. But for large tweezer strength ($m\omega^2=10\,V_\text{max}$), the imaginary part of the spectrum vanishes and also eigenstates inside of a gap are visible. %This motivates the computation of the system's winding number.
+% \begin{figure}[h]
+%     \hspace*{-2cm}
+%     \includegraphics{pictures/spectrum_abs_of_tuned_BdG_various_shift_opt.pdf}
+%     \caption{\textbf{Spectrum of BdG Hamiltonian for different trap frequencies.} For different strengths of the optical trap the real and imaginary part of the spectrum is plotted. The atom number used for this computation is 8. In the last row the absolute value of the spectra is shown.}
+%     \label{fig:spectrum_BdG}
+% \end{figure}%\hfill\newpage
+% However by calculating the positive spectrum for larger atom numbers, as depicted in \figref{fig:pos_spectrum_different_chainlengths} one realizes that there is no real gap that withstands an infinite lattice size limit. This indicates that the system does not possess topological states, which can be affirmed by calculating the system's winding number, under the approximation that the periodicity breaking due to the small shifts of the trap center can be neglected.
+% \begin{figure}[h]
+%     \hspace*{-2cm}
+%     \includegraphics{pictures/spectrum_abs_of_tuned_BdG_various_chainlengths_for_gap_10V.pdf}
+%     \caption{\textbf{Positive spectrum of BdG Hamiltonian for different atom numbers.}}
+%     \label{fig:pos_spectrum_different_chainlengths}
+% \end{figure}
+
+% The first step is to transform the dynamical matrix into momentum space. When recapitulating the momentum space form of the general Bogoliubov-de Gennes Hamiltonian, \eqref{eq:Fourier Hamiltonian}, one can infer the structure of the dynamical matrix as
+% \begin{align*}
+%    H_k&=\begin{pmatrix}
+%         \tilde{U}(k) & U(k)\\
+%        - \overline{U(-k) }& -\overline{\tilde{U}(-k)}
+%     \end{pmatrix} =\begin{pmatrix}
+%         \tilde{U}(k) & U(k)\\
+%        - {U(k) }& -{\tilde{U}(k)}
+%     \end{pmatrix} 
+% \end{align*}
+% This form is independent of the explicit shape of $U$ and the potential. By assuming only that $U$ is generated by a second order expansion of a potential with two sublattices, i.e. \eqref{eq:U-matrix}, the form of $H_k$ can be inferred.
+% \begin{gather*}
+%     H_k = \begin{pmatrix}
+%         \tilde{U}(k) & U(k)\\
+%        - {U(k) }& -{\tilde{U}(k)}
+%     \end{pmatrix} \\
+%     \tilde{U}_k = \begin{pmatrix}
+%         b(k) & d(k)\\
+%         \bar{d}(k)& b(k)
+%     \end{pmatrix}\quad U_k = \begin{pmatrix}
+%         c(k) & d(k)\\
+%         \bar{d}(k) & c(k)
+%     \end{pmatrix}
+% \end{gather*}
+% Exploiting the symmetric structure of the matrix one can write
+% \begin{align*}
+%     H_k &= \tau_z \otimes \tilde{U}_k + i\tau_y \otimes U_k\\
+%     \tilde{U}_k &=  \sigma_0\,b(k)  + \sigma_x\,\text{Re}[d(k)] -\sigma_y\,\text{Im}[d(k)]\\
+%     U_k &=  \sigma_0\,c(k)  + \sigma_x\,\text{Re}[d(k)] -\sigma_y\,\text{Im}[d(k)]\\
+%     \Rightarrow\quad H_k &= b(k)\,\tau_z \otimes \sigma_0 + c(k)\,i\tau_y \otimes \sigma_0 + \text{Re}[d(k)]\,(\tau_z+i\tau_y) \otimes \sigma_x - \text{Im}[d(k)]\,(\tau_z+i\tau_y) \otimes \sigma_y
+% \end{align*}
+% where $\tau_\alpha$, $\sigma_\alpha$ $\alpha\in\{0,x,y,z\}$ are the usual Pauli matrices. In these expressions $b$, $c$, $d$ can be matrices treating the different directions of displacements from the trap center. The tensor product is not written explicitly in these cases.
+% Writing an arbitrary matrix in the form
+% \begin{align*}
+%     X&= \mathbb{1}\otimes A + \tau_x \otimes B + \tau_y \otimes C + \tau_z \otimes D
+% \end{align*}
+% one can compute the commutation relation by using
+% \begin{align*}
+%     \left[ O\otimes P, R\otimes S \right]&=\half \,[O,R]\otimes \{P,S\}+ \half\,\{O,P\}\otimes [R,S]
+% \end{align*}
+% \begin{align*}
+%     [H_k,X]&= \left[\left( \tau_z \otimes \tilde{U} + i \tau_y\otimes U\right)\;,\; \left(\mathbb{1} \otimes A + \tau_x \otimes B + \tau_y \otimes C + \tau_z \otimes D \right)\right] \\
+% &= \tau_z \otimes [\tilde{U}, A] + i \tau_y \otimes [U, A] + i \tau_y \otimes \{\tilde{U}, B\} + \tau_z \otimes \{U, B\} \\
+% &\quad - i \tau_x \otimes \{\tilde{U}, C\} + i \mathbb{1} \otimes [U, C] + \mathbb{1} \otimes [\tilde{U}, D] - \tau_x \otimes \{U, D\} \\
+% &= \mathbb{1} \otimes ( i[U, C] + [\tilde{U}, D] ) - \tau_x \otimes ( i\{\tilde{U}, C\} + \{U, D\} ) \\
+% &\quad + \tau_y \otimes ( i[U, A] + i\{\tilde{U}, B\} ) + \tau_z \otimes ( [\tilde{U}, A] + \{U, B\} )
+% \end{align*}
+% All of the summands are independent of each other, as are the pauli matrices. Therefore every summand has to vanish itself. To show that this is true I use the similarity of $\tilde{U}$ and $U$, in the form $\tilde{U}=\mathbb{1}\otimes b(k)+W$ and $U=\mathbb{1}\otimes c(k)+W$. The vanishing of the terms that come with $\mathbb{1}$ and $\tau_x$ yields 
+% \begin{align*}
+%     i\,[U,C] + [\tilde{U},D]&=0\\
+%     \Rightarrow\quad i\,[\mathbb{1}\otimes c(k),C]+ [\mathbb{1}\otimes b(k),D]+ [W,i\,C+D]&=0\\
+%     \text{and}\quad i\,\{\tilde{U}, C\} + \{U, D\}&=0\\
+%     \Rightarrow\quad i\,\{\mathbb{1}\otimes c(k),C\}+ \{\mathbb{1}\otimes b(k),D\}+\{W,i\,C+D\}&=0
+% \end{align*}
+% $b(k)$ and $c(k)$ differ only by a constant diagonal term, originating from the trap potential. This lets the last row read
+% \begin{align*}
+%     i\,\frac{\omega}{2}\,\{\mathbb{1},C\}+ \{\mathbb{1}\otimes b(k),i\,C+D\}+\{W,i\,C+D\}&=0
+% \end{align*}
+% By exploiting that this equation has to hold for any $k$ with $X$ $k$-independent and realizing that $b(k)$ and $W(k)$ are independent functions one follows that $C=0$ and therefore also $D=0$. Similarly one proceeds for the first and second term
+% \begin{align*}
+%     [U, A] + \{\tilde{U}, B\}&=0\\
+%     \Rightarrow\quad[\mathbb{1}\otimes c(k),A]+ \{\mathbb{1}\otimes b(k),B\}+[W,A]+\{W,B\}&=0\\
+%     [\tilde{U}, A] + \{U, B\}&=0\\
+%     \Rightarrow\quad[\mathbb{1}\otimes b(k),A]+ \{\mathbb{1}\otimes c(k),B\}+[W,A]+\{W,B\}&=0\\
+%     \Rightarrow\quad-\frac{\omega}{2}\,[\mathbb{1},A]+\frac{\omega}{2}\,\{\mathbb{1},B\}&=0\\
+%     \Rightarrow\quad B&=0
+% \end{align*}
+% Using again the independence of $b(k)$ and $W(k)$ one follows $[W,A]=0$. The matrix $W$ can then be written as
+% \begin{align*}
+%     W &= \sum_{\alpha,\beta\in\{0,x,y,z\}}w_{\alpha,\beta}(k)\,\sigma_\alpha\otimes\sigma_\beta\\
+%     &= \sigma_x\otimes\left( w_{x,0}\,\mathbb{1}+w_{x,x}\,\sigma_x+w_{x,z}\,\sigma_z \right)+\sigma_y\otimes\left( w_{y,0}\,\mathbb{1}+w_{y,x}\,\sigma_x+w_{y,z}\,\sigma_z \right)
+% \end{align*}
+% Due to the independence of the $w_{\alpha,\beta}(k)$ functions, $A$ has to commute with every summand individually. The only matrix which is not proportional to the identity, that commutes with the $\sigma_x$-term is $\sigma_x\otimes\mathbb{1}$. But this does not commute with the $\sigma_y$-term. Hence the $A$ has to be proportional to the identity and therefore $X$ has to be proportional to the identity.
+
+
+
+% % Combining the second and fourth row results in
+% % \begin{align*}
+% %     i\,C\,b(k)+D\,c(k)+W\,(i\,C+D)=0
+% % \end{align*}
+% % At this point it can be exploited that in order for X to be a symmetry of the system it has to commute with $H_k$ for all $k$ and hence be independent of $k$. Thus one can derive the equation by $k$ and can use $b'(k)=c'(k)$.
+% % \begin{align*}
+% %     (2\,b'(k)+W')\,(i\,C+D)=0
+% % \end{align*}
+% % This implies either $i\,C+D=0$ or $\text{Image}(i\,C+D)\subseteq \text{Kernel}(2\,b'(k)+W')$. In both cases there have to be vectors $\alpha\neq0$ such that
+% % \begin{align*}
+% %     (i\,C+D)\,\alpha=0\\
+% %     \Rightarrow\quad D\alpha=-i\,C\alpha
+% % \end{align*}
+% % Since every $4\times4$ matrix $X$ can be written in the form
+% % \begin{align*}
+% %     X = \sum_{\alpha,\beta\in\{0,x,y,z\}}x_{\alpha,\beta}\, \tau_\alpha \otimes \sigma_\beta
+% % \end{align*}
+% % one can conclude that the only matrix commuting with $H_k$ is the identity, i.e $[X,H_k]=0$ $\Rightarrow X=\mathbb{1}$. As no two different pauli matrices commute, the occurrence of $\tau_z$ and $\tau_y$ implies $x_{\alpha,\beta}=0$ for $\alpha\neq0$, similarly the occurrence of $\sigma_x$ and $\sigma_y$ implies $x_{\alpha,\beta}=0$ for $\beta\neq0$. 
+% Thus $H_k$ is irreducible as it has no unitary symmetries. This allows to perform a topological classification. %It is worth to mention that in the general form it can even be assumed that $b(k)$, $c(k)$ and $d(k)$ are symmetric matrices which couple modes of different directional displacement $x$, $y$, $z$. It has to be, however, assumed that these matrices are irreducible. With this requirement the irreducibility of the dynamical matrix remains intact. 
+% Exploiting the chiral symmetry, one can change to a basis where the chiral transformation $\Sigma_x^k=(\mathbb{1},-\mathbb{1})$. In this basis $H_k$ takes the form
+% \begin{gather*}
+%     H_k' = \begin{pmatrix}
+%         0 & S_k\\
+%         T_k & 0
+%     \end{pmatrix}= \half\,\begin{pmatrix}
+%         \mathbb{1} & \mathbb{1}\\
+%         \mathbb{1} & -\mathbb{1}
+%     \end{pmatrix}\,H_k\,\begin{pmatrix}
+%         \mathbb{1} & \mathbb{1}\\
+%         \mathbb{1} & -\mathbb{1}
+%     \end{pmatrix}\\\
+%     S_k = \begin{pmatrix}
+%         b(k)-c(k) & 0\\
+%         0 & b(k)-c(k)
+%     \end{pmatrix}\quad T_k = \begin{pmatrix}
+%         b(k)+c(k) & 2\,d(k)\\
+%         2\,\bar{d}(k) & b(k) + c(k)
+%     \end{pmatrix}
+% \end{gather*}% This is confirmed when looking at the eigenstates inside the gap of \figref{fig:spectrum_BdG}, when $m\omega^2=10\,V_\text{max}$.
+% As both matrices $S_k$ and $T_k$ are hermitian the Hamiltonian has vanishing winding number, indicating a topological trivial phase. The structure of $S_k$ and $T_k$ remains the same for higher dimensional displacements. I want to mention that if there are no pairing terms, i.e. $\mathbf{\Delta}=0$, the Hamiltonian is block diagonal and therefore not irreducible. In this case the introduction of holes is redundant and the winding number can be calculated from a single block, which can lead to non-vanishing winding numbers. It is thereby shown that the pairing terms prohibit the occurrence of topologically non-trivial phases in 1D for motional degrees of freedom stemming from a second order tailor expansion of an interaction potential.\hfill\newpage
+
+
+\section{Excitation conservation}
+My analysis of topological phases and states will first focus on the topologically more simple case, where the number of motional excitations in the array is conserved.
+% Contrary to the previous section, the system can also be investigated in the regime, where the number of motional excitations is conserved. 
+% Here the system can already be reduced to a single particle picture without the introduction of holes. 
+In order for this regime to be valid, the trapping strength has to dominate over the interaction between the atoms, which implies $m\omega^2>>\text{max}(U)$, as well as the condition that the linear terms in $a$ and $a^\dagger$, stemming from the first order taylor expansion, can be neglected. 
+% As demonstrated in the previous section, this can be achieved by choosing appropriate parameters. Hence the Hamiltonian can be projected onto a subspace of fixed excitation number, where it takes the form
+In \appref{appendix:derivation_Hamiltonian} it is derived that an introduction of a constant shift to the motional displacement operators can be used to eliminate this first order. The shift takes the form
+$\{\delta\mathbf{R}_l\}=\{\delta\tilde{\mathbf{R}}_l+\mathbf{\Delta}_l\}$, where $\delta\mathbf{R}_l$ and $\delta\tilde{\mathbf{R}}_l$ are operators and $\mathbf{\Delta}_l$ are just constant vectors. Neglecting all constant terms the Hamiltonian minus the momentum term $\tilde{\mathcal{H}}=\mathcal{H}-\sum_i\mathbf{P}_i/2m$ up to second order reads
+\begin{align*}
+    \tilde{\mathcal{H}}(\{\delta\mathbf{R}_l\})&= \sum_i \frac12 m \omega^2 \,(\delta\tilde{\mathbf{R}}_i+\mathbf{\Delta}_i)^2+ \sum_i\frac{\partial \mathcal{H}_I(\{\mathbf{R}_l\})}{\partial \mathbf{R}_i}\,(\delta\tilde{\mathbf{R}}_i+\mathbf{\Delta}_i) + \sum_{i,j}(\delta\tilde{\mathbf{R}}_i+\mathbf{\Delta}_i)\,U_{i,j}\,(\delta\tilde{\mathbf{R}}_j+\mathbf{\Delta}_j)\\
+    &= \sum_i \frac12 m \omega^2 \,\delta\tilde{\mathbf{R}}_i^2  + \sum_{i,j}\delta\tilde{\mathbf{R}}_i\,U_{i,j}\,\delta\tilde{\mathbf{R}}_j + \sum_i\left(\frac{\partial \mathcal{H}_I(\{\mathbf{R}_l\})}{\partial \mathbf{R}_i} +\sum_j\,\left( 2\, U_{j,i} + m\omega^2\,\delta_{ij}\right)\,\mathbf{\Delta}_j  \right)\,\delta\tilde{\mathbf{R}}_i,
+\end{align*}
+Thus the linear order vanishes as long as the following holds
+\begin{align*}
+    \frac{\partial \mathcal{H}_I(\{\mathbf{R}_l\})}{\partial \mathbf{R}_i} +\sum_j\,\left( 2\, U_{j,i} + m\omega^2\,\delta_{ij}\right)\,\mathbf{\Delta}_j=0\quad \forall i
+\end{align*}
+This can be interpreted as the shift of the potential minimum that has to occur due to the competition between interaction and trap potential, which is dominated by the interaction for shorter distance between the atoms and by the trap for longer distances. \figref{fig: quadratic completion scheme} illustrates this mechanism, which stays valid as long as the necessary shifts $\mathbf{\Delta}_i$ are sufficiently small in order for the second order taylor approximation to be faithful.
+\begin{figure}[h]
+    \hspace*{-2cm}
+    \includegraphics{pictures/quadratic_completion2.pdf}
+    \caption{\textbf{Scheme for completing the square.} The addition of a quadratic and a linear function results in a displacement of the parabola. This is also true for the superposition of trap and interaction potential for small displacements from trap center, where the second order is a good approximation.}
+    \label{fig: quadratic completion scheme}
+\end{figure}
+Thus after finding a particular configuration of the system where the linear order terms can be eliminated through the process described above, the Hamiltonian in second quantization takes the simple form
+\begin{align*}
+    \mathcal{H}' &= \sum_i \hbar\omega\,a_i^\dagger a_i +\frac{\hbar}{2m\omega}\, \sum_{i,j} U_{i,j}\,\left( a_i^\dagger a_j + a_i\,a_j^\dagger  \right)
+\end{align*}
+By going into the reference frame of the harmonic trap oscillation, one can avoid the first term of this expression. The corresponding transform via $\exp(-it\omega\sum_ia_i^\dagger a_i)$ lets the Hamiltonian read
+\begin{align}\label{eq:hopping Hamiltonisn}
+    \mathcal{H}&=\frac{\hbar}{m\omega}\, \sum_{i,j} U_{i,j}\,a_i^\dagger a_j\\
+    &= (\mathbf{a}^\dagger)^t\,H\,\mathbf{a}\qquad\text{with }H=\frac{\hbar}{m\omega}\,\left(  U_{i,j} \right)_{i,j}\notag
+\end{align}
+Again the vector of annihilation operators is introduced $\mathbf{a}=(a_1,a_2,\dots)$. In the following I will consider a staggered chain of atoms, which can be divided into two sublattices $A$ and $B$, as depicted in \figref{fig:chain scheme}. 
+\begin{figure}[h]
+    % \hspace*{-2cm}
+    \includegraphics{pictures/chain_with_interaction_arrows_wo_dipole.pdf}
+    \caption{\textbf{Zik-zak chain.} Interactions up to next nearest neighbors are presented. The two sublattices A and B are depicted in colors red and blue respectively.}
+    \label{fig:chain scheme}
+\end{figure}
+For the characterization of the symmetries of this system it is practical to consult the momentum space representation of the Hamiltonian of a chain with periodic boundary conditions. The transformation into momentum space is carried out by taking advantage of the sublattice structure.
+% For the transformation into momentum space one can take advantage of this sublattice structure.
+% can also be performed in the annihilation/creation operator picture by dividing the system into two sublattices $L_A=(\mathbf{R}_1,\mathbf{R}_3,\mathbf{R}_5,\dots)$ and $L_B=(\mathbf{R}_2,\mathbf{R}_4,\dots)$. T
+The operators in $A$ and $B$ transform via
+\begin{align*}
+    a_{\mathbf{k}} = \sum_{\mathbf{R}\in L_{A}} e^{-i\mathbf{k}\cdot\mathbf{R}}\,a_{\mathbf{R}}\\
+    b_{\mathbf{k}} = \sum_{\mathbf{R}\in L_{B}} e^{-i\mathbf{k}\cdot\mathbf{R}}\,a_{\mathbf{R}}
+\end{align*}
+This relation lets one write the Hamiltonian in momentum space as well.
+\begin{align*}
+    \mathcal{H} &=\sum_{C,D\in\{A,B\}}\int_{\mathbb{T}^d}\frac{dk}{(2\pi)^d}\,\int_{\mathbb{T}^d}\frac{dk'}{(2\pi)^d}\,  \sum_{\substack{\mathbf{R}\in L_C;\,\mathbf{R}'\in L_D}}H(\mathbf{R}-\mathbf{R}')\,e^{-i\,(\mathbf{k}\mathbf{R}-\mathbf{k}'\mathbf{R}')}\, c_{\mathbf{k}}^{\dagger} d_{\mathbf{k}'}\\
+    &=\sum_{C,D\in\{A,B\}}\int_{\mathbb{T}^d}\frac{dk}{(2\pi)^d}\,\int_{\mathbb{T}^d}\frac{dk'}{(2\pi)^d}\,  \sum_{\substack{\mathbf{R}\in L_C;\,\Delta\mathbf{R}\in\{ L_D-L_C\}}}H(\Delta\mathbf{R})\,e^{-i\,(\mathbf{k}-\mathbf{k}')\,\mathbf{R}+i\,\mathbf{k}'\Delta\mathbf{R}}\, c_{\mathbf{k}}^{\dagger} d_{\mathbf{k}'}\\
+    &=\sum_{C,D\in\{A,B\}}\int_{\mathbb{T}^d}\frac{dk}{(2\pi)^d} \sum_{\substack{\Delta\mathbf{R}\in\{ L_D-L_C\}}}H(\Delta\mathbf{R})\,e^{i\,\mathbf{k}\Delta\mathbf{R}}\, c_{\mathbf{k}}^{\dagger} d_{\mathbf{k}}\\
+    &=:\int_{\mathbb{T}^d}\frac{dk}{(2\pi)^d}\sum_{C,D\in\{A,B\}} H_\mathbf{k}^{C,D}\, c_{\mathbf{k}}^{\dagger} d_{\mathbf{k}}=:\int_{\mathbb{T}^d}\frac{dk}{(2\pi)^d}\, (\mathbf{a}_{\mathbf{k}}^\dagger)^t\,H_\mathbf{k}\,\mathbf{a}_{\mathbf{k}}
+\end{align*}
+with $\mathbf{a}_\mathbf{k}=(a_\mathbf{k},b_\mathbf{k})$. 
+Since $\Delta\mathbf{R}^{A,B}=-\Delta\mathbf{R}^{B,A}$ and $\Delta\mathbf{R}^{A,A}=\Delta\mathbf{R}^{B,B}$ the form of $H_\mathbf{k}$ is 
+\begin{align}\label{eq:H_k decomposition}
+    H_\mathbf{k}&=\begin{pmatrix}
+        H_\mathbf{k}^{A,A} & H_\mathbf{k}^{A,B}\\
+        (H_\mathbf{k}^{A,B})^* & H_\mathbf{k}^{A,A}
+    \end{pmatrix}\notag\\
+    &=\mathbb{1}\otimes H_\mathbf{k}^{A,A} + \sigma_x\otimes\text{Re}\left[ H_\mathbf{k}^{A,B} \right]-\sigma_y\otimes\text{Im}\left[ H_\mathbf{k}^{A,B} \right]
+\end{align}
+The submatrices of $H_\mathbf{k}$ can again be matrices themselves that couple the different directions of displacement and thus have the form of
+\begin{align}\label{eq:xy-decomposition}
+    O &= O_0\,\mathbb{1}+ O_x\,\sigma_x+ O_z\,\sigma_z
+\end{align}
+In this case the matrix $H_\mathbf{k}$ is only irreducible if it contains non-zero $\sigma_x$ and $\sigma_y$ contributions in the first slot of the tensor product as well as $\sigma_x$ and $\sigma_z$ contributions in its second slot.
+It is important to note that the decomposition of $H_k$ into pauli matrices contains only independent functions of $k$ as coefficients. This implies that for the evaluation of commutation or anti-commutation relations, that are carried out for an investigation of the symmetries of the system, each contribution to $H_\mathbf{k}$ can be considered independently.
+\vfill\newpage
+
+\subsection{One dimensional displacement}
+Implementing the zik-zak chain from \figref{fig:chain scheme} one can realize decoupling of the different directions of displacement inside the trap through energy separation. When the separation in energy, stemming from different trap potentials for each direction, is much larger than the interaction between them, transfer between different motional directions is suppressed. Using optical tweezers the trap frequencies usually differ sufficiently enough between radial and axial direction for a decoupling of their motion to take place. Additional decoupling of the two radial directions of motion can be achieved by using an elliptically shaped gaussian laser beam for the optical tweezers, which results in different radial trap strengths.\\
+\textbf{questions not considered}\begin{itemize}
+    \item axial and the other radial trap frequency are less than $\omega_x$, which implies larger displacement in those directions, which on the other hand increases disturbance in the interaction strength.
+\end{itemize}
+
+After choosing the vertical distance $h$ between the suplattices as well as the orientation of the dipole moment according to \figref{fig:vanishing first order} the terms linear in creation and annihilation operators can be neglected and the Hamiltonian takes the form of \eqref{eq:hopping Hamiltonisn}, which can be analyzed with respect to its topological phase.
+\begin{figure}[h]
+    % \hspace*{-2cm}
+    \includegraphics{pictures/tuning_first_order_to_zero_well.pdf}
+    \caption{\textbf{Configuration for vanishing first order terms.} The geometric configurations of the chain in terms of parallel displacements of the two sublattices and the orientation of the dipole unit-vector are depicted ($d_x=\sqrt{1/3}$). As seen in c) the displacements of the trap center that compensate the first order contributions are very small compared to the distances between sites, which maintains the expansion to second order of the potential as reliable.}
+    \label{fig:vanishing first order}
+\end{figure}
+% As a one-dimensional chain I will investigate the zik-zak configuration with alternating distances, as depicted in \figref{fig:chain scheme}. 
+As this Hamiltonian is $T=+1$ time reversal symmetric, with respect to the Altland-Zirnbauer symmetry classes \cite{ryuTopologicalInsulatorsSuperconductors2010}, the only possibility in 1D that lets the system possess topological phases requires the Hamiltonian to be in the BDI class and thus be particle-hole and chiral symmetric. With the knowledge of time reversal symmetry the latter to symmetries imply each other and it suffices to show that one of those symmetries is satisfied. For a matrix $H_k$ to be chiral symmetric one demands, as stated in \secref{sec:winding number}, that $\{H_k,X\}=0$ for an unitary matrix $X$. 
+
+
+
+% In the case with only one-dimensional displacements one immediately recognizes that chiral symmetry is only fulfilled if the term $H_k^{A,A}$ vanishes. This is only possible for all $k$ if the Hamiltonian does not couple sites within the same sublattice. 
+
+
+
+% The difference in trap depth with respect to the axial versus the radial direction of the trap allows to decouple axial ($z$-axis) and radial $xy$-plane degrees of freedom. Exchange between these two directions is suppressed if the energy separation is much larger than the their coupling. Additionally in the case of a strong elliptically shaped trap in the $xy$ plane decoupling of all three spatial directions is achieved.
+
+% For displacements only along the $x$-axis, $H_k^{A,A}$ and $H_k^{A,B}$ become just complex numbers. 
+\begin{figure}[h]
+    % \hspace*{-2cm}
+    \includegraphics{pictures/edge_occupation_alpha2.pdf}
+    \vspace*{-0.3cm}
+    \caption{\textbf{Edge occupation in dependence of onsite potential strength.} The left panel shows the spectrum of $H$ in dependence of the spacing between the atoms for different values of $\alpha$. Energies are given in units of $V_0=\hbar V(a)/(2m\omega a^2)$. In the diagram, $\alpha$ is an artificial factor with whom the diagonal of matrix $H$ is multiplied, in order to show how this term pulls the in-gap modes into the bulk. For the highlighted $b$-values the left panel shows how the edge occupation degrades with increasing $\alpha$.}
+    \label{fig:1D dis edge occupation}
+\end{figure}
+The only way that the system possesses chiral symmetry is then that $H_k^{A,A}=0$. This requires that interactions between sublattices vanish as well as the onsite terms of the interaction matrix. Interactions within one sublattice can be tuned to zero by choosing the $x$-component of the dipole unit-vector to $d_x=1/\sqrt{3}$. But the onsite terms are an inherent feature of the model stemming from the second order expansion of the dipole potential and cannot be avoided by the geometry of the system. These onsite terms destroy the chiral symmetry of the chain and prohibit edge-states to form. \figref{fig:1D dis edge occupation} shows what happens if the diagonal of matrix $U$ is artificially multiplied by a factor $\alpha\in[0,1]$.$\alpha=1$ restores the original $U$ matrix and it is seen that no edge states prevail in this scenario. As the diagonal terms of $U$ are of the same magnitude as the other coupling strengths, the in-gap states get expelled from the gap and loose their edge-occupation as $\alpha$ is increased. On the other hand the inhomogeneity of the diagonal prohibits one from making a transformation that eliminates this terms similar to the transformation into the interaction picture performed before \eqref{eq:hopping Hamiltonisn}.
+
+
+
+By tuning the trap potential in such a way that it compensates the inhomogeneity of the diagonal of $H$, one can restore chiral symmetry and the presence of edge states. As discussed in \secref{sec:dipole traps} the accuracy of implementing a certain trap frequency usually reaches 1\% standard deviation with the record lying at 0.15\%. \figref{fig:1D dis spectrum} takes this uncertainty into account and confirms the presence of states inside of the gap, that are well separated from the bulk spectrum. As confirmed in \figref{fig:gap and localization analysis} these states are strongly localized at the boundaries of the chain.
+\begin{figure}[h]
+    % \hspace*{-2cm}
+    \includegraphics{pictures/edge_stability_trapnoise_x_version3.pdf}
+    % \vspace*{-0.3cm}
+    \caption{\textbf{Average spectrum.} Average spectra over different trap noise distributions are depicted. The uncertainty in trap frequency is modeled as a gaussian distribution with standard deviation of $\sigma=1\%$ (a) and $\sigma=0.2\%$ (b). %For each figure $1000$ samples have been generated. The left column uses a larger set of possible relative displacements of the two sublattices in comparison with the right column which necessitates a smaller dipole strength in order to stay in the phonon conversation regime. This results in a larger coupling to noise ratio for a larger part of the displacement configurations.
+     The red dotted curves depict the the mean of the two eigenenergies, whose states are most localized at the edges, while the red shaded area indicates their standard deviation and the black dotted curves show the averaged next neighbor in energy to the two most localized states.}
+     % The vertical yellow lines mark displacement configurations for which a more detailed analysis of the gaps is shown in \figref{fig:gap and localization analysis}.}
+    \label{fig:1D dis spectrum}
+\end{figure}
+\begin{figure}[h]
+    % \hspace*{-2cm}
+    \includegraphics{pictures/edge_gap_stability_trapnoise_x_version3.pdf}
+    % \vspace*{-0.3cm}
+    \caption{\textbf{Edge occupation and gap size.} a)-b) The maximal localization on the edges of the system is shown for varying displacements between the sublattices. The localization for a state $\mathbf{x}$ is defined as $n_\text{edge}/n_\text{bulk}=(|x_1|^2+|x_L|^2)/(\sum_{i=2}^{L-1}|x_i|^2)$ with $L$ being the number of atoms in the chain. For the displacement values marked in \figref{fig:1D dis spectrum} the distribution of the upper (dark red) and lower (light red) gap between edge and bulk states is shown in the insets. a) (b)) treats the case for trap noise of $\delta\omega=1\%$ ($\delta\omega=0.2\%$). Figures c) and d) show the non-gaussian distributions of the edge localization for $\delta\omega=1\%$ and $\delta\omega=0.2\%$ respectively.}
+    \label{fig:gap and localization analysis}
+\end{figure}
+
+%\\\\
+% one can estimate the precision in overall trap frequency to be around 1\%. This ratio is also in the order of magnitude of the ratio between interaction and trapping frequency for the model at hand. It is therefore just at the edge of being able to reduce the onsite terms of the interaction matrix in an sufficient way, as to bring the boundary-localized in-gap modes back to the spectrum. Hence, at this current state the trap frequency can on its own be a source of uncertainty that brakes the edge localization of states, but future improvements in the precision of trap strength configuration could allow to tune the system to a proper topological phase.
+
+% The coupling between any states should be much smaller than the trapping strength. The maximal coupling can be estimated by the spectrum of the Hamiltonian by the following argument. It holds
+% \begin{align*}
+%     \text{max}\{\left\|H\psi\right\||\left\|\psi\right\|=1\}=E_\text{max}
+% \end{align*}
+% where $E_\text{max}$ is the maximal eigenvalue of $H$. It follows
+% \begin{align*}
+%     \text{sup}\{\left\|\braket{\psi|H|\phi}\right\||\psi\neq\phi\}\leq E_\text{max}
+% \end{align*}
+%  Let $S$ be the basis change that transforms the Hamiltonian into diagonal form $S^{-1}HS=D$.
+% \begin{align*}
+%     \text{max}\{|\braket{\psi|H|\phi}|\,|\psi\neq\phi\}&=\text{max}\{|\braket{\psi|SDS^{-1}|\phi}|\,|\psi\neq\phi\}\\
+%     &=\text{max}\{|\braket{\psi|D|\phi}|\,|\psi\neq\phi\}\\
+%     &\leq\text{max}\{\braket{\psi|\text{max}(|D|)\mathbb{1}|\phi}|\psi\neq\phi\}\\
+%     &<\text{max}(|D|)
+% \end{align*}
+% The last expression can be estimated by choosing the states $\psi$ and $\phi$ such that they are supported by the same basis vectors but one of the basis $\{\hat{e}_i\}_{i=1,\dots,L}$ in which $H$ is diagonal, i.e 
+% \begin{align*}
+%     \ket{\psi}=\frac{1}{\sqrt{n}}\,\sum_{i=1}^n\hat{e}_i,\quad\ket{\phi}=\frac{1}{\sqrt{n+1}}\,\sum_{i=1}^{n+1}\hat{e}_i\quad n<L\\
+%     \Rightarrow \quad\braket{\psi|E_\text{max}\mathbb{1}|\phi}=\frac{n}{\sqrt{n^2+n}}\,E_\text{max}\\
+%     \Rightarrow \quad\text{max}\{\braket{\psi|H|\phi}|\psi\neq\phi\}\leq\frac{1}{\sqrt{2}}\,E_\text{max}
+% \end{align*}
+\newpage
+\subsection{Two dimensional displacement}
+
+
+For displacements along both $x$ and $y$-direction, where equal trap strength along both directions is assumed, one also can achieve a suppression of the first order expansion of the interaction potential. This is shown in \figref{fig:vanishing first order xy}, where the dipole orientation is such that $d_x=1/\sqrt{3}$ as in the scenario of one dimensional displacements.
+\begin{figure}[h]
+    % \hspace*{-2cm}
+    \includegraphics{pictures/tuning_first_order_to_zero_xy.pdf}
+    \caption{\textbf{Configuration for vanishing first order terms.} The geometric configurations of the chain in terms of parallel displacements of the two sublattices and the orientation of the dipole unit-vector are depicted ($d_x=\sqrt{1/3}$). As seen in c) the displacement of the trap center that compensate the first order contributions are very small compared to the distances between sites, which maintains the expansion to second order of the potential as reliable.}
+    \label{fig:vanishing first order xy}
+\end{figure}
+In this setup the only way chiral symmetry can be meaningfully fulfilled is for vanishing $H_k^{A,A}$. Despite the cancellation of the onsite terms $xx$ and $yy$ through the trap potential, it is not possible to realize this condition due to the presence of onsite $xy$-interactions that cannot be eliminated by the trap.
+% It is only possible to optimize the ratio between $H_k^{A,A}$ and $H_k^{A,B}$ for every chain geometry by choosing an appropriate orientation of the dipole moment. 
+Nevertheless there appear states in the gap that are highly localized on the edges in either $x$ or $y$-direction, as shown in \figref{fig:edge occupation 2d dis}. The two peaks in subpanel h) can be explained by the random noise induced by the trap potential, which breaks the mirror symmetry of the chain. As a consequence states localized at each edge and for each direction individually get separated in energy, such that the gap modes are only localized at one edge and in one direction of displacement. The two peaks stem from $x$ and $y$-direction edge states. But as a result of the trap noise they get mixed in energy throughout the sample.
+\vfill\newpage
+%The optimal ratio $H_k^{A,A}/H_k^{A,B}$ is shown in \figref{fig:optimal ratio AA to AB} for different lattice configurations.  It was also assumed that the onsite terms get cancelled by an appropriate choice of the trap potentials. 
+% \begin{figure}[h]
+%     \hspace*{-2cm}
+%     \includegraphics{pictures/optimal_tuning_HAA_vs_HAB.pdf}
+%     \caption{\textbf{Optimal ratio between maximum of $H_k^{A,A}$ and minimum of $H_k^{A,B}$.} The ratio is computed taking to account nearest neighbor interactions for $H_k^{A,B}$ and next to nearest neighbor interactions for $H_k^{A,A}$. The circles depict the 1D cross section for which the spectrum and the edge occupation is considered in \figref{fig:edge occupation 2d dis}. }
+%     \label{fig:optimal ratio AA to AB}
+% \end{figure}
+% The chiral symmetry is not satisfied for these configurations. But one can nevertheless analyze if there are states inside of the bulk gap that are well localized at the edges of the chain. This is shown in \figref{fig:edge occupation 2d dis}. One actually finds modes inside the bulk gap, which are localized at the edges. But those states are not separated from the bulk spectrum in a sufficient way and are therefore not stable.  
+% \begin{figure}[h]
+%     % \hspace*{-2cm}
+%     \includegraphics{pictures/edge_occupation_xy_model.pdf}
+%     \caption{\textbf{Spectrum and edge states for 2D displacement.} For the cross section specified in \figref{fig:optimal ratio AA to AB} the spectrum is presented in a). Inside the bulk gap as well as inside the bulk spectrum states are found that are highly localized at the boundaries of the system. These states are depicted in c) and d) respectively. Figure c) shows the ratio of edge occupation to bulk occupation, where the edge contains the outer four sites of the chain.}
+%     \label{fig:edge occupation 2d dis}
+% \end{figure}
+
+\begin{figure}[H]
+    % \hspace*{-2cm}
+    % \includegraphics{pictures/xy_displacement_backup.png}
+    \includegraphics{pictures/edge_and_gap_xy_model3.pdf}
+    \caption{\textbf{Spectrum and edge states for 2D displacement.}
+    Panel a) shows the full averaged spectrum over the course of parameters in \figref{fig:vanishing first order xy} (average over 200 samples) \textbf{displacement is not incorporated yet!}. The close up shown in b) reveals 4 distinct modes in the gap, which coincide with the states that are most localized at the boundaries of the chain, that are marked with colors. The colored envelope of these edge states depicts their standard deviation with respect to their spectral localization. It indicates that the edge modes are well separated from the bulk. This is confirmed by figure g) where a histogram of the energy gap from the lowest gap mode to the lower band is depicted for $b/a=0.9$. In panels c)-f) the relative occupation at the edges is shown for the different gap modes, as indicated by their color. The localization at the edges is defined as $n_\text{edge}/n_\text{bulk}=(\sum_{i=1}^2|x_i|^2+|x_{L+1-i}|^2)/(\sum_{i=2}^{L-1}|x_i|^2)$ (with $L$ the number of atoms). A closer look of the distribution of the boundary localization is shown in h) for the lowest gap states at $b/a=0.9$. 
+    }
+    % In the upper left corner the full spectrum of the Hamiltonian is shown. A positive and a negative band can be identified, which envelope another bulk band at around zero energy. A closer look at the zero energy region is shown in the upper right corner. The energies with the highest edge occupation are indicated by colored dots, while the standard deviation of their spectral position over a sample of $200$ trap noise configurations is marked by the color-shaded areas. The four panels below this graph show the mean edge occupation of these states with error bars. Especially for the lowest energy states shown, the edge occupation reaches high values, whilst at the same time these states are more separated from the bulk than the others. A closer look at those states for the value of $b/a=0.9$ (lower left panel) shows, however, that the separation from the bulk spectrum is not stable or even most likely. The lower middle panel shows the distribution of edge excitations for this state.}
+    \label{fig:edge occupation 2d dis}
+\end{figure}
+
+
+
+
+\section{State preparation}
+% \subsection{Trap shaking}
+% First let us investigate the case where the trap is moved in an oscillatory manner, i.e.the trap center $x_0(t)$ follows the movement
+% \begin{align*}
+%     x_0(t) = x_0 \sin(\Omega t)
+% \end{align*}
+% This implies a time-dependent Hamiltonian of the form
+% \begin{align*}
+%     H_\text{trap}(t)&= \frac{\hat{p}^2}{2m} + \frac{1}{2} m \omega^2 (\hat{x}-x_0(t))^2\\
+%     &= \frac{\hat{p}^2}{2m} + \frac{1}{2} m \omega^2 \hat{x}^2 - m \omega^2 \hat{x} x_0(t) + \frac{1}{2} m \omega^2 x_0(t)^2
+% \end{align*}
+% writing this Hamiltonian in terms of creation and annihilation operators and neglecting constant terms yields
+% \begin{align*}
+%     H_\text{trap}(t) &= \hbar \omega\,a^\dagger a - \sqrt{\frac{\hbar m \omega^3}{2}}\,x_0(t)\,(a+a^\dagger) 
+% \end{align*}
+% The corresponding Heisenberg equation of motion for the annihilation operator reads
+% \begin{align*}
+%     \dot{a} &= -i\omega a + i \sqrt{\frac{m \omega^3}{2\hbar}}\,x_0(t)\\
+%     &:= -i\omega a + i \lambda \sin(\Omega t)
+% \end{align*}
+% As this is the equation of motion for a periodically displaced harmonic oscillator, I use the ansatz $a(t)=e^{-i\omega t}a+d(t)$ which yields
+% \begin{align*}
+%     \dot{a}&= -i\omega e^{-i\omega t}a + \dot{d}(t)=-i\omega a(t)+ i\lambda \sin(\Omega t)\\
+%     \Rightarrow\quad \dot{d}(t)&= -i\omega d(t) + i\lambda \sin(\Omega t)
+% \end{align*}
+% This is the equation of motion for a purely scalar quantity and can be solved by the ansatz $d(t)=e^{-i\omega t}f(t)$, which yields
+% \begin{align*}
+%     \dot{d}(t)&= -i\omega e^{-i\omega t}f(t) + e^{-i\omega t}\dot{f}(t)=-i\omega d(t)+ i\lambda \sin(\Omega t)\\
+%     \Rightarrow \quad \dot{f}(t)&= i\lambda e^{i\omega t} \sin(\Omega t) 
+% \end{align*}
+% Thus the equation of motion for the annihilation operator is correctly solved by the expression
+% \begin{align*}
+%     a(t) &= e^{-i\omega t}a + e^{-i\omega t}\int_0^t dt'\, i\lambda e^{i\omega t'} \sin(\Omega t')
+% \end{align*}
+% Starting from the vacuum state, the system evolves as a coherent state $\ket{\alpha(t)}$ with the time-dependent state label \cite{carruthersCoherentStatesForced1965}
+% \begin{align*}
+%     \alpha(t) &= \int_0^t dt'\, i\lambda e^{i\omega t'} \sin(\Omega t')\\
+%     &= \lambda \int_0^t dt'\, \frac{1}{2}\left( e^{ i( \omega +\Omega)t'} -  e^{ i( \omega -\Omega)t'} \right)\\
+%     &= \frac{\lambda}{2}\left( \frac{e^{ i( \omega +\Omega)t}-1}{i(\omega+\Omega)} -  \frac{e^{ i( \omega -\Omega)t}-1}{i(\omega-\Omega)} \right)\\
+%     &= \frac{\lambda}{2i(\omega^2-\Omega^2)}\left[ 2\Omega+\omega e^{i\omega t}\left(e^{i\Omega t}-e^{-i\Omega t}\right)- \Omega e^{i\omega t} \left(e^{i\Omega t}+e^{-i\Omega t}\right) \right]\\
+%     &= \frac{\lambda}{i(\omega^2-\Omega^2)}\left[ \Omega + e^{i\omega t}\left(i\omega \sin(\Omega t) -\Omega \cos(\Omega t)\right)\right]
+% \end{align*}
+% The mean number of excitations in the system is given by 
+% \begin{align*}
+%     \braket{n(t)} &= |\alpha(t)|^2\\
+%     &= \frac{\lambda^2}{(\omega^2-\Omega^2)^2}\left[ \left(\Omega- \omega\sin(\omega t)\sin(\Omega t) - \Omega \cos(\omega t) \cos(\Omega t) \right)^2  + \left( \omega \cos(\omega t)\sin(\Omega t) -\Omega \sin(\omega t)\cos(\Omega t)\right)^2  \right]
+%     % &= \frac{\lambda^2}{(\omega^2-\Omega^2)^2}\left[ \Omega^2 + \omega^2 \sin^2(\Omega t) + \Omega^2 \cos^2(\Omega t) + 4\,\omega\,\Omega\,\sin(\Omega t)\,\sin(\omega t) + 4\,\Omega^2\,\cos(\Omega t)\,\cos(\omega t) \right]
+% \end{align*}
+% The maximum of the mean excitation number's periodic oscillation depends on the frequency of the trap shaking $\Omega$ and of its amplitude $x_0$. \figref{fig:dis amplitude} shows the amplitude necessary to reach a mean excitation number of $\braket{n}=1$ for different shaking frequencies. The speed and frequency of the trap motion is limited by several experimental constraints. One of them is the responds time of the AOD generating the trap, which is in the order of $10\,\mu s$. This limits the frequency of the trap shaking to $\Omega\lesssim 100\,kHz$, when one takes into account the reshaping of the entire trap potential. In \cite{hendersonExperimentalDemonstrationPainting2009} arbitrary trap potentials are generated by fast averaging over multiple trap configurations. They reported a limiting ramping frequency of the AOD of $25\,kHz$, over which distortions of the trap shape where present. Nevertheless for mere motion of the trap center higher change rates of the AOD frequency seem to be used \cite{luAstigmatismfree3DOptical2026}. Even with the lower limit of $25\,$kHz coherent excitation of atom movement can be realized with small displacement amplitudes.
+% \begin{figure}[H]
+%     % \hspace*{-2cm}
+%     \includegraphics{pictures/necessary_trap_displacement_for_excitation.pdf}
+%     \caption{\textbf{Necessary displacement amplitude for trap shaking.} }
+%     \label{fig:dis amplitude}
+% \end{figure}
+\subsection{Resonant sideband pulses}
+The standard way to prepare a motional Fock state of an atom in a trap, is to perform a sequence of sideband pulses. The interaction of a laser with the atom can be described by The Hamiltonian
+\begin{align*}
+    H&=\frac{\omega_a}{2} \sigma_z+ {\omega_T } a^\dagger a + 2\Omega \sigma_x\cos(kx-\omega_L t+\phi),
+\end{align*}
+with $\omega_a$, $\omega_T$ and $\omega_L$ being the atomic transition, trap and laser frequency respectively. The next step is to transform into the interaction picture with respect to the uncoupled atom and trap evolution and perform a rotating wave approximation.
+\begin{align*}
+    H_\text{int}&= \Omega \sigma_+ \exp\left(i\left[\eta\left(a\,e^{-i\omega_T t}+ a^\dagger e^{i\omega_T t}\right)-\delta t + \phi\right]\right)+\text{h.c.}%\frac{\Delta}{2} \sigma_z + 
+\end{align*}
+Here $\delta=\omega_L-\omega_a$ is the detuning between atomic transition and the laser. For small Lamb-Dicke parameter $\eta=k\sqrt{\hbar/(2m\omega)}\ll1$, where the motion of the atom takes place on scales much smaller than the wavelength of the laser, one can expand the exponential in orders of $\eta$.
+\begin{align*}
+    H_\text{int}&\approx \Omega\sigma_+\,\left[ 1+ i\eta\left(a\,e^{-i\omega_T t}+ a^\dagger e^{i\omega_T t}\right) \right]\,e^{-i(\delta t-\phi)}+\text{h.c.}
+\end{align*}
+By choice of the detuning one can make either the carrier-transition ($\delta=0$ motion is not affected) the blue sideband transition ($\delta=\omega_T$ additional motion is created) or the red sideband transition ($\delta=-\omega_T$ a motional quanta is destroyed) resonant. In this way one can generate motional Fock states by applying a sequence of $\pi$-pulses to the atom with the correct detunings \cite{winelandExperimentalIssuesCoherent1997}.
+
+\section{Bogoliubov de Gennes Model}
+% \section{Transfer of edge motion}
+% \section{Domain wall ?}
