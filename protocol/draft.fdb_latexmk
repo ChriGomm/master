@@ -1,14 +1,14 @@
 # Fdb version 4
-["biber draft"] 1796822023.21548 "draft.bcf" "draft.bbl" "draft" 1796822027.35123 0
-  "draft.bcf" 1796822027.20752 110119 9b018541821d7d127bcbe03bb2b98e9a "pdflatex"
-  "sources4.bib" 1795596717.07288 61585 cb249985c7aa104ea63432ab785ae579 ""
+["biber draft"] 0 "draft.bcf" "draft.bbl" "draft" 1797428262.22218 -1
+  "draft.bcf" 1797428262.07249 110200 e564785606896e3664370ceb8286ec31 "pdflatex"
+  "sources4.bib" 1797266095.59188 63510 a3d13ffc50aa11b7a19ca6183c4bb561 ""
   (generated)
   "draft.bbl"
   "draft.blg"
   (rewritten before read)
-["pdflatex"] 1796822025.54435 "/home/christian/Documents/master/protocol/draft.tex" "draft.pdf" "draft" 1796822027.35141 0
+["pdflatex"] 1797428260.30749 "/home/christian/Documents/master/protocol/draft.tex" "draft.pdf" "draft" 1797428262.22236 0
   "/etc/texmf/web2c/texmf.cnf" 1758895203.64774 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/christian/Documents/master/protocol/draft.tex" 1796818588.15878 13463 f25023bbcf5dc842ca9da2be6d2445bc ""
+  "/home/christian/Documents/master/protocol/draft.tex" 1797243397.48004 13504 3ea871554e01c001950cc91ad36a95db ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/mnsymbol/MnSymbolA.enc" 1177804218 3341 78e600b269762aa2a25a5293cc4535c0 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/mnsymbol/MnSymbolC.enc" 1177804218 3275 8d7166dfdbc31ffdc8aba0c31b3bd5c8 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/mnsymbol/MnSymbolD.enc" 1177804218 3375 808c88761dbdc66fc653d18f42765b64 ""
@@ -358,17 +358,18 @@
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1758895216.07337 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1758895244 8213773 f45dae838239d55b66681526ece92c70 ""
   "StandardPages.sty" 1759150099.35658 3802 cf878797be82f080136d69564456bed0 ""
-  "draft.aux" 1796822027.20152 31344 d907c2ffbca273d6ad416ffe108b631c "pdflatex"
-  "draft.bbl" 1796822023.69696 64933 22acfed53ceafc3eacebbc1886b4ef99 "biber draft"
-  "draft.lof" 1796822027.20817 5256 5851af90417e9e3f8574016ded2d7862 "pdflatex"
-  "draft.out" 1796822026.66108 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "draft.run.xml" 1796822027.20817 2435 500170155a62055cc58ccb11a220beeb "pdflatex"
-  "draft.tex" 1796818588.15878 13463 f25023bbcf5dc842ca9da2be6d2445bc ""
-  "draft.toc" 1796822027.20817 2846 feb38a37174f18e1e8530a397a0c5456 "pdflatex"
+  "draft.aux" 1797428262.06647 32021 efb734cf538fbe284add70bc4b5b611e "pdflatex"
+  "draft.bbl" 1797266098.61667 67583 1b2430a40cc1df119ec3a4291c9273d7 "biber draft"
+  "draft.lof" 1797428262.0739 5276 6a64b47cd8b0ff04e0d9888f02f8bef8 "pdflatex"
+  "draft.out" 1797428261.46855 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "draft.run.xml" 1797428262.0739 2435 500170155a62055cc58ccb11a220beeb "pdflatex"
+  "draft.tex" 1797243397.48004 13504 3ea871554e01c001950cc91ad36a95db ""
+  "draft.toc" 1797428262.0739 2933 fc306318e104235355ce9a6bf2e08ada "pdflatex"
   "draft_sections/Appendix_derivation_Hamiltonian.tex" 1796663752.65726 15865 b05e7e19dbe3b17cf4bfc2eff6489329 ""
-  "draft_sections/motional_topology.tex" 1796822021.19448 61141 54c9a9956c47eb4eae81d0afe160461c ""
+  "draft_sections/introduction.tex" 1797252311.83808 2395 28ec05cc5e7ed7dff62199b148783700 ""
+  "draft_sections/motional_topology.tex" 1796822093.13091 61141 54c9a9956c47eb4eae81d0afe160461c ""
   "draft_sections/story.tex" 1796818535.85559 1568 a500fcc6ac2d08b141b48c959e1e0d6e ""
-  "draft_sections/theory.tex" 1796819754.53367 53827 0c048f1793b642ee2596f2514b2df6bc ""
+  "draft_sections/theory.tex" 1797428258.21853 62049 7e95d6c83b99e6d50f8813bfdbec987a ""
   "pictures/chain_with_interaction_arrows_wo_dipole.pdf" 1789748320.29083 5753 64050cdf35f688c15ec2e9fc6224bdcc ""
   "pictures/edge_and_gap_xy_model3.pdf" 1796750544.56485 364797 fe6511ced69548a16542a751b73ee4c3 ""
   "pictures/edge_gap_stability_trapnoise_x_version3.pdf" 1796494561.1413 343170 f8c7729a0a629f5edfefb68b892710b3 ""

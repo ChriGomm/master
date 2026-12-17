@@ -19,6 +19,53 @@
 
 \refsection{0}
   \datalist[entry]{none/global//global/global}
+    \entry{gallagherRydbergAtoms1994}{book}{}
+      \name{author}{1}{}{%
+        {{hash=c627baea1ca18724da441b55fc7a26ed}{%
+           family={Gallagher},
+           familyi={G\bibinitperiod},
+           given={Thomas\bibnamedelima F.},
+           giveni={T\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{c627baea1ca18724da441b55fc7a26ed}
+      \strng{fullhash}{c627baea1ca18724da441b55fc7a26ed}
+      \strng{bibnamehash}{c627baea1ca18724da441b55fc7a26ed}
+      \strng{authorbibnamehash}{c627baea1ca18724da441b55fc7a26ed}
+      \strng{authornamehash}{c627baea1ca18724da441b55fc7a26ed}
+      \strng{authorfullhash}{c627baea1ca18724da441b55fc7a26ed}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{In recent years, Rydberg atoms have been the subject of intense study, becoming the testing ground for several quantum mechanical problems. This book provides a comprehensive description of the physics of Rydberg atoms, highlighting their remarkable properties by reference to their behaviour in a wide range of physical situations. Following an overview of the basic properties of Rydberg atoms, their interactions with electric and magnetic fields are analysed in detail. The collisions of Rydberg atoms with neutral and charged species are described, and the use of multichannel quantum defect theory in the study of Rydberg atomic systems is discussed. Experimental and theoretical research in this extensive field is also reviewed, making the book valuable to both graduate students and established researchers in physics and physical chemistry.}
+      \field{isbn}{978-0-521-02166-1}
+      \field{series}{Cambridge {{Monographs}} on {{Atomic}}, {{Molecular}} and {{Chemical Physics}}}
+      \field{title}{Rydberg {{Atoms}}}
+      \field{urlday}{14}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{1994}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1017/CBO9780511524530
+      \endverb
+      \verb{file}
+      \verb /home/christian/Zotero/storage/NKQLMDW2/B610BDE54694936F496F59F326C1A81B.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.cambridge.org/core/books/rydberg-atoms/B610BDE54694936F496F59F326C1A81B
+      \endverb
+      \verb{url}
+      \verb https://www.cambridge.org/core/books/rydberg-atoms/B610BDE54694936F496F59F326C1A81B
+      \endverb
+    \endentry
     \entry{oechsnerAnamorphicShapingLaser2019}{article}{}
       \name{author}{3}{}{%
         {{hash=403ebc19431c87f0f988368b00655911}{%
@@ -43,8 +90,8 @@
       \strng{authorbibnamehash}{d3318ffc9e069ea726ea172eec85ed2b}
       \strng{authornamehash}{f5f50b37d290c3a1a08c384275a242cb}
       \strng{authorfullhash}{d3318ffc9e069ea726ea172eec85ed2b}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{shorttitle}
       \field{abstract}{Abstract Anamorphic beam shaping optics are, e.g., used to transform elliptical laser beams to a round shape before coupling them to single‐mode optical fibers. Conversely, there are cases where originally round laser beams need to be transformed into an elliptical shape. The article describes some sample applications and discusses several concepts of anamorphic beam shaping and their respective advantages and disadvantages.}
@@ -102,8 +149,8 @@
       \strng{authorbibnamehash}{fe64ee81819c2d533ee5596c0c4a5c71}
       \strng{authornamehash}{c7cb039d06c32e8fe13a603a80124e40}
       \strng{authorfullhash}{fe64ee81819c2d533ee5596c0c4a5c71}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{The subject of this review are atom traps based on optical dipole forces in laser fields, along with their unique features as storage devices at ultralow energies. The basic physics of the dipole interaction is discussed, and the experimental background of dipole trapping experiments is explained. Specific trapping schemes and experiments are presented, where the wide range of applications of dipole traps is explored considering particular examples.}
@@ -150,8 +197,8 @@
       \strng{authorbibnamehash}{d9e110720bd5bfb82ea097ff5434bb00}
       \strng{authornamehash}{d9e110720bd5bfb82ea097ff5434bb00}
       \strng{authorfullhash}{d9e110720bd5bfb82ea097ff5434bb00}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Physical Review Letters}
@@ -182,8 +229,8 @@
       \strng{authorbibnamehash}{f3a9c3f52c8cbf33631a75cc3ac04b39}
       \strng{authornamehash}{f3a9c3f52c8cbf33631a75cc3ac04b39}
       \strng{authorfullhash}{f3a9c3f52c8cbf33631a75cc3ac04b39}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{PRX Quantum}
@@ -201,8 +248,8 @@
       \endverb
     \endentry
     \entry{ArrayIndividualCircular}{online}{}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labeltitlesource}{title}
       \field{title}{Array of {{Individual Circular Rydberg Atoms Trapped}} in {{Optical Tweezers}} | {{Phys}}. {{Rev}}. {{Lett}}.}
       \field{urlday}{6}
@@ -266,8 +313,8 @@
       \strng{authorbibnamehash}{33cd3f701f6d426ec8512fde2c5b54dc}
       \strng{authornamehash}{f5359d386575574fadeee9c5f5006a8b}
       \strng{authorfullhash}{33cd3f701f6d426ec8512fde2c5b54dc}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{Neutral atom qubits with Rydberg-mediated interactions are a leading platform for developing large-scale coherent quantum systems. In the majority of experiments to date, the Rydberg states are not trapped by the same potential that confines ground state atoms, resulting in atom loss and constraints on the achievable interaction time. In this Letter, we demonstrate that the Rydberg states of an alkaline earth atom, ytterbium, can be stably trapped by the same red-detuned optical tweezer that also confines the ground state, by leveraging the polarizability of the Yb+ ion core. Using the previously unobserved 3𝑆1 series, we demonstrate trapped Rydberg atom lifetimes exceeding 100 𝜇⁢s, and observe no evidence of auto- or photoionization from the trap light for these states. We measure a coherence time of 𝑇2=59 𝜇⁢s between two Rydberg levels, exceeding the 28 𝜇⁢s lifetime of untrapped Rydberg atoms under the same conditions. These results are promising for extending the interaction time of Rydberg atom arrays for quantum simulation and computing, and are vital to capitalize on the extended Rydberg lifetimes in circular states or cryogenic environments.}
@@ -336,8 +383,8 @@
       \strng{authorbibnamehash}{781233eb074e96e0be80bb39c828b079}
       \strng{authornamehash}{9bd01344696713c0f1c232d1279dbc59}
       \strng{authorfullhash}{781233eb074e96e0be80bb39c828b079}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{Coherence time and gate fidelities in Rydberg atom quantum simulators and computers are fundamentally limited by the Rydberg state lifetime. Circular Rydberg states are highly promising candidates to overcome this limitation by orders of magnitude, as they can be effectively protected from decay due to their maximum angular momentum. We report the first realization of alkaline-earth circular Rydberg atoms trapped in optical tweezers, which provide unique and novel control possibilities due to the optically active ionic core. Specifically, we demonstrate creation of very high-𝑛 (𝑛 =79) circular states of 88Sr. We measure lifetimes as long as 2.55 ms at room temperature, which are achieved via cavity-assisted suppression of black-body radiation. We show coherent control of a microwave qubit encoded in circular states of nearby manifolds, and characterize the qubit coherence time via Ramsey and spin-echo spectroscopy. Finally, circular-state tweezer trapping exploiting the Sr+ core polarizability is quantified via measurements of the trap-induced light shift on the qubit. Our work opens routes for quantum simulations with circular Rydberg states of divalent atoms, exploiting the emergent toolbox associated with the optically active core ion.}
@@ -422,8 +469,8 @@
       \strng{authornamehash}{deee0507e3ae75bc59f855efcc7b6518}
       \strng{authorfullhash}{d93bef7d64f986eb74f430a04a8a8aaf}
       \field{extraname}{1}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{We demonstrate single-atom trapping in two-dimensional arrays of microtraps with arbitrary geometries. We generate the arrays using a spatial light modulator, with which we imprint an appropriate phase pattern on an optical dipole-trap beam prior to focusing. We trap single 87Rb atoms in the sites of arrays containing up to approximately 100 microtraps separated by distances as small as 3 𝜇⁢m, with complex structures such as triangular, honeycomb, or kagome lattices. Using a closed-loop optimization of the uniformity of the trap depths ensures that all trapping sites are equivalent. This versatile system opens appealing applications in quantum-information processing and quantum simulation, e.g., for simulating frustrated quantum magnetism using Rydberg atoms.}
@@ -475,8 +522,8 @@
       \strng{authorbibnamehash}{2d147734ab49de34aec62eb5adb26581}
       \strng{authornamehash}{2d147734ab49de34aec62eb5adb26581}
       \strng{authorfullhash}{2d147734ab49de34aec62eb5adb26581}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Development of {{Optical Tweezer}} Techniques with {{Acousto Optic Deflectors}} for Atomic Quantum Simulators}
@@ -537,8 +584,8 @@
       \strng{authornamehash}{deee0507e3ae75bc59f855efcc7b6518}
       \strng{authorfullhash}{d93bef7d64f986eb74f430a04a8a8aaf}
       \field{extraname}{2}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{We demonstrate single-atom trapping in two-dimensional arrays of microtraps with arbitrary geometries. We generate the arrays using a spatial light modulator, with which we imprint an appropriate phase pattern on an optical dipole-trap beam prior to focusing. We trap single 87Rb atoms in the sites of arrays containing up to approximately 100 microtraps separated by distances as small as 3 𝜇⁢m, with complex structures such as triangular, honeycomb, or kagome lattices. Using a closed-loop optimization of the uniformity of the trap depths ensures that all trapping sites are equivalent. This versatile system opens appealing applications in quantum-information processing and quantum simulation, e.g., for simulating frustrated quantum magnetism using Rydberg atoms.}
@@ -1073,8 +1120,8 @@
       \strng{authorbibnamehash}{a1e72475a4183353a70069961c9d5f8d}
       \strng{authornamehash}{035bcba2a623d6271544f2147efb4345}
       \strng{authorfullhash}{a1e72475a4183353a70069961c9d5f8d}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{We study chiral models in one spatial dimension, both static and periodically driven. We demonstrate that their topological properties may be read out through the long time limit of a bulk observable, the mean chiral displacement. The derivation of this result is done in terms of spectral projectors, allowing for a detailed understanding of the physics. We show that the proposed detection converges rapidly and it can be implemented in a wide class of chiral systems. Furthermore, it can measure arbitrary winding numbers and topological boundaries, it applies to all non-interacting systems, independently of their quantum statistics, and it requires no additional elements, such as external fields, nor filled bands.}
@@ -1140,8 +1187,8 @@
       \strng{authorbibnamehash}{e796206db38de31c55877e4f5af154bb}
       \strng{authornamehash}{b2afe9d1439255b39dd52994c8a925b6}
       \strng{authorfullhash}{e796206db38de31c55877e4f5af154bb}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{We systematically study topological phases of insulators and superconductors (or superfluids) in three spatial dimensions. We find that there exist three-dimensional (3D) topologically nontrivial insulators or superconductors in five out of ten symmetry classes introduced in seminal work by Altland and Zirnbauer within the context of random matrix theory, more than a decade ago. One of these is the recently introduced ℤ2 topological insulator in the symplectic (or spin-orbit) symmetry class. We show that there exist precisely four more topological insulators. For these systems, all of which are time-reversal invariant in three dimensions, the space of insulating ground states satisfying certain discrete symmetry properties is partitioned into topological sectors that are separated by quantum phase transitions. Three of the above five topologically nontrivial phases can be realized as time-reversal invariant superconductors. In these the different topological sectors are characterized by an integer winding number defined in momentum space. When such 3D topological insulators are terminated by a two-dimensional surface, they support a number (which may be an arbitrary nonvanishing even number for singlet pairing) of Dirac fermion (Majorana fermion when spin-rotation symmetry is completely broken) surface modes which remain gapless under arbitrary perturbations of the Hamiltonian that preserve the characteristic discrete symmetries, including disorder. In particular, these surface modes completely evade Anderson localization from random impurities. These topological phases can be thought of as three-dimensional analogs of well-known paired topological phases in two spatial dimensions such as the spinless chiral (𝑝𝑥±𝑖⁢𝑝𝑦)-wave superconductor (or Moore-Read Pfaffian state). In the corresponding topologically nontrivial (analogous to “weak pairing”) and topologically trivial (analogous to “strong pairing”) 3D phases, the wave functions exhibit markedly distinct behavior. When an electromagnetic U(1) gauge field and fluctuations of the gap functions are included in the dynamics, the superconducting phases with nonvanishing winding number possess nontrivial topological ground-state degeneracies.}

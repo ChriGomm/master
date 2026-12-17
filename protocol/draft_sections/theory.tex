@@ -1,9 +1,74 @@
 \chapter{Theoretical Background}
+In this chapter I will introduce the fundamentals of the platform, on which the topological model will be implemented, an array of trapped Rydberg atoms. For this purpose I will give a short introduction into Rydberg atoms and the interactions that arise between them. I will also address how the atoms are trapped in optical tweezers and put the trap forces in context with the interactions between atoms. In the second section of the theory chapter, I will give an introduction to symmetry protected topological phases, where I present the symmetries necessary to observe such phases, as well as the indicators that imply topological edge states through the bulk boundary correspondence.
+
+
 \section{Rydberg atoms}
-\subsection{Characterization}
+Rydberg atoms provide a versatile and adept platform to study quantum many body phenomena. Their main advantages are there strong interactions compared to their lifetime, which can be controlled to high degree with respect to their shape and strength. The ability to arrange these atoms in arbitrary geometries with the help of optical dipole traps represents another resource that makes those system capable to simulate a large variety of models and dynamics.
+\subsection{Characteristic properties}
+Rydberg atoms are created from alkali and alkaline earth metals by promoting the valence electron to a highly excited energy state. This has the effect that the electron is prominently located at a larger distance from the nucleus and the other electrons of the atom, which together constitute a positively charged core. The distribution of charges inside the core has a limited impact on the far distant electron, which results in hydrogen like properties of the highly excited states. The large distance of the valence electron from the core generates a large dipole moment of the Rydberg atoms, which in consequence causes strong interactions between the atoms. 
+
+The hydrogen like nature of Rydberg atoms makes it possible to apply quantum defect theory, in order to get an intuitive understanding of the atoms. One of the aspects of this theory is the introduction of a quantum defect $\delta_l$ that depends on the angular momentum quantum number $l$ and modifies the principal quantum number $n^*=n-\delta_l$. In this way the typical energy scaling remains the same as for the hydrogen atom.
+\begin{align*}
+    E_{nl}\propto -\frac{1}{(n^*)^2}
+\end{align*}
+The aforementioned large orbitals of the Rydberg states scale as $\braket{r}\propto (n^*)^2$, which consequently is also the scaling of their dipole moment. The behavior of the lifetime can be found according to the rate of spontaneous emission from level $n,l$ to $n',l'$. 
+\begin{align*}
+\Gamma_{nl,n'l'}\propto \omega_{nl,n'l'}^3\,|\braket{nl|r|n'l'}|^2
+\end{align*}
+where $\omega_{nl,n'l'}=(E_{nl}-E_{n'l'})/\hbar$ is the energy difference between the levels. The radiative decay is therefore dominated by the dipole-allowed transitions with the highest energy difference. For low $l$ states this corresponds to the ground state GS or other low lying states. In this case $\omega_{nl,\text{GS}}$ does not depend on $n$ in leading order and the scaling stems from the dipole moment, which is dominated by the normalization of $\ket{nl}$ \cite{gallagherRydbergAtoms1994}. As a result the scaling of the lifetime $\tau_R$ of low $l$ Rydberg states due to spontaneous emission scales like 
+\begin{align*}
+    \tau_R\propto n^3
+\end{align*}
+For states with similar principal quantum number $n\approx n'$ their energy difference scales as $\omega_{nl,n'l'}\propto 1/n^3$. As a result circular Rydberg atoms, where the decay is dominated by transitions between neighboring circular states and the transition matrix element is approximately $\braket{r}$, the lifetime is enhanced compared to low $l$ states which manifests in a different scaling
+\begin{align*}
+    \tau_C\propto n^5
+\end{align*}
+The lifetimes of the Rydberg states is additionally reduced by induced emission due to black body radiation. For this decay mechanism the spontaneous decay rate is enhanced by the occupation number $\bar{n}$ of the corresponding mode.
+\begin{align*}
+    \Gamma_{BB}=\bar{n}\,\Gamma_{sp}
+\end{align*} 
+At room temperature the approximation $\bar{n}\approx k_B T/\omega$ gives rise to a scaling of the black body radiation as
+\begin{align*}
+    \tau_{BB}\propto n^2
+\end{align*}
+The additivity of decay rates lets the black body induced decay dominate the total decay rate, and especially for circular Rydberg states deeply decreases the lifetime. It holds
+\begin{align*}
+    \tau_\text{total}=\frac{1}{\tau_{R/C}}+\frac{1}{\tau_{BB}}
+\end{align*}
+This is the reason why experiments involving circular Rydberg states are often performed in cryogenic environments or use cavity-assisted black body suppression techniques.
+
+
 \subsection{Interactions between Rydberg atoms}
-\subsubsection{Van der Waals}
+The large extension of Rydberg atoms, which corresponds to large electric dipole moments, gives rise to strong interactions with other Rydberg atoms. This type of interaction has the form of the usual classical coupling of two permanent dipoles and usually is accompanied by state swaps between Rydberg atoms. Through the exchange of virtual photons also coupling between atoms with the same internal state arise, the so-called van der Waals interactions. In the following I will describe these two types of interaction in more detail.
 \subsubsection{Dipole-Dipole}
+For highly excited states of alkali or alkaline earth atoms the valence electron has a large distance from the core, which consists of nucleus and lower electron shells. For example the $\ket{79C}=\ket{n=79,l=78,j=78}$ circular Rydberg state of Sr$^{88}$ has an extent of $\braket{r}\approx330\,$nm while the mean distance from the nucleus for the highest excited core electron is $\braket{r}\approx0.16\,$nm. In such a regime it is justified to approximate the electrostatic interaction between two atoms as 
+\begin{align*}
+    V_{aa}=\frac{e^2}{4\pi\varepsilon_0}\,\left( \frac{1}{\left|\mathbf{R}+\mathbf{r}_1-\mathbf{r}_2\right|} + \frac{1}{\left|\mathbf{R}\right|} -  \frac{1}{\left|\mathbf{R}+\mathbf{r}_1\right|} -  \frac{1}{\left|\mathbf{R}-\mathbf{r}_2\right|} \right)
+\end{align*}
+where $\mathbf{R}$ is the distance between cores and $\mathbf{r}_i$ is the distance of each electron from its core. When $\left|\mathbf{R}\right|\gg\left|\mathbf{r}_i\right|$ it is again possible to approximate the potential through its dipole contribution.
+\begin{align*}
+    V_{dd}(\mathbf{R}) = \frac{1}{4\pi\varepsilon_0}\,\left(\frac{\mathbf{{d}}_1\cdot\mathbf{{d}}_2}{R^3}-3\,\frac{(\mathbf{R}\cdot \mathbf{{d}}_1)(\mathbf{R}\cdot \mathbf{{d}}_2)}{R^5}\right).
+\end{align*}
+Here $\mathbf{d}_i=e\mathbf{r}_i$ is the dipole, which inherits its operator nature from the electron position relative to the core. The dipole operator can be represented in a basis of atomic levels. Due to the fixed parity of each atomic eigenstate the diagonal terms of this representation vanish. Restricting the consideration to only two levels the interaction has the form of a state swap between the two atoms
+\begin{align*}
+    V_{dd}\propto\sigma_x
+\end{align*}
+in the basis of $\ket{\psi_1}\ket{\psi_2}$ and $\ket{\psi_2}\ket{\psi_1}$.
+
+\subsubsection{Van der Waals}
+There is no direct dipole coupling of two atoms in the same state, due to the zero diagonal part of the dipole operator. Nevertheless the coupling to other energy levels still induces a dynamics of such a two atom state. Whenever the energy splitting between neighboring energy levels is much larger than their dipole coupling, one can formulate a perturbative picture of the dynamics. For this purpose consider the system initially prepared in the subspace $V_1$ spanned by $\ket{1},\dots,\ket{M}$ of a $N$-dimensional Hilbert space $V$ ($M<N$). The Hamiltonian may be written as 
+\begin{align*}
+    H&= \sum_{\substack{i,j\in\{1,\dots,M\}\\
+    k,l\in\{M+1,\dots,N\}}}
+    \braket{i|H_1|j}\,\ket{i}\bra{j}+\braket{i|\Delta|n}\,\ket{i}\bra{n}+\braket{n|\Delta^\dagger|i}\,\ket{n}\bra{i}+\braket{n|H_2|m}\,\ket{n}\bra{m}\\
+    &=\begin{pmatrix}
+        H_1&\Delta\\
+        \Delta^\dagger&H_2
+    \end{pmatrix}
+\end{align*}
+Taking a look at the equations of motion gives an intuitive insight into the approximation. Let $x\in V_1$, $y\in V\backslash V_1$
+
+
 \subsection{Dipole traps}\label{sec:dipole traps}
 A widely used technique to trap neutral atoms are optical tweezer/ dipole traps. In the simplest classical model, an external electric field $\mathbf{E}$ induces a dipole moment $\mathbf{p}$ in the atom, with which it interacts. The potential describing this interaction is just
 \begin{align*}
@@ -226,7 +291,7 @@ The bulk-boundary correspondence can come in different mathematical forms \cite{
 \begin{align*}
     -\frac{1}{2\pi}\,\int_{\mathbb{T}^d}\frac{d^dk}{(2\pi^d)}\,\hat{\mathcal{T}}\left(g(\hat{H}_{k_1})\,\nabla_{k_1}\hat{H}_{k_1}\right)&= \text{Ch}_2(P_F)
 \end{align*} 
-Let us disassemble the relation. $\text{Ch}_2(P_F)$ is the Chern number computed for the Fermi projection, which is the projection on the energy bands of the bulk Hamiltonian below the Fermi energy $\mu_F$, whereas the Fermi energy is located in the bulk gap. The chern number is an index which is computed exclusively from the bulk Hamiltonian and takes integer values. The left hand-side of the equation, however, is a property of the boundary Hamiltonian an represents a charge current. $\hat{\mathcal{T}}$ is the trace per unit volume in the direction perpendicular to the boundary and the hats denote boundary operators. $\hat{H}_{k_1}$ is the half-space Hamiltonian transformed into momentum space along the periodic first dimension, whereas $g$ is an arbitrary continuous function with support exclusively in the bulk energy gap. 
+Let us disassemble the relation. $\text{Ch}_2(P_F)$ is the Chern number computed for the Fermi projection, which is the projection on the energy bands of the bulk Hamiltonian below the Fermi energy $\mu_F$, whereas the Fermi energy is located in the bulk gap. The chern number is an index which is computed exclusively from the bulk Hamiltonian and takes integer values, an example is the winding number or odd chern number in one dimension. The left hand-side of the equation, however, is a property of the boundary Hamiltonian and represents a charge current. $\hat{\mathcal{T}}$ is the trace per unit volume in the direction perpendicular to the boundary and the hats denote boundary operators. $\hat{H}_{k_1}$ is the half-space Hamiltonian transformed into momentum space along the periodic first dimension, whereas $g$ is an arbitrary continuous function with support exclusively in the bulk energy gap. 
 
 Therefore $g(\hat{H}_{k_1})$ is only non-vanishing for any $g$ of this property, if the boundary Hamiltonian has eigenenergies inside the bulk energy gap. Thus for non vanishing bulk chern number, the half-space system must possess energies inside the bulk gap.
 
